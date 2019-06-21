@@ -16,7 +16,7 @@ Um eine ausreichende Performance gewährleisten zu können, verwendet das Projek
 
 Das Projekt gliedert sich dabei in Grobe Teile:
 * Design
-  * Gamedesign
+  * [Gamedesign](https://github.com/TrueDoctor/DiscoBot/wiki/Gamedesign)
   * Grafikdesign
   * Animationen
   * Sounddesign
