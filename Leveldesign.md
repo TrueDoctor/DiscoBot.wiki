@@ -1,0 +1,1 @@
+Geplant ist ein sidescroller mit abwechselndem Terrain.
