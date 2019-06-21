@@ -17,11 +17,11 @@ Um eine ausreichende Performance gewährleisten zu können, verwendet das Projek
 Das Projekt gliedert sich dabei in Grobe Teile:
 * Design
   * [Gamedesign](https://github.com/TrueDoctor/DiscoBot/wiki/Gamedesign)
-  * Grafikdesign
-  * Animationen
-  * Sounddesign
-  * Leveldesign
+  * [Grafikdesign](https://github.com/TrueDoctor/DiscoBot/wiki/Grafikdesign)
+  * [Animationen](https://github.com/TrueDoctor/DiscoBot/wiki/Animationen)
+  * [Sounddesign](https://github.com/TrueDoctor/DiscoBot/wiki/Sounddesign)
+  * [Leveldesign](https://github.com/TrueDoctor/DiscoBot/wiki/Leveldesign)
 * Programmierung
-  * Frontend
-  * Backend
-  * Gamelogik
+  * [Frontend](https://github.com/TrueDoctor/DiscoBot/wiki/Frontend)
+  * [Backend](https://github.com/TrueDoctor/DiscoBot/wiki/Backend)
+  * [Gamelogik](https://github.com/TrueDoctor/DiscoBot/wiki/Gamelogik)
