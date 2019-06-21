@@ -1,0 +1,1 @@
+Für die Animation ist derzeit angedacht, die Animationssoftware [DragonBones](http://dragonbones.com/en/index.html) zu verwenden, da die damit erzeugten Animationsdateien leicht zu verwenden sind.
