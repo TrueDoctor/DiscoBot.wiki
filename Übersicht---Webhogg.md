@@ -13,3 +13,15 @@ Szenario: Ich schicke einem/einer Kommiliton*In in der Vorlesung einen Hyperlink
 Koordiniert wird das ganze über einen gemeinsamen [Discord Server](https://discord.gg/eUFYnBM)
 
 Um eine ausreichende Performance gewährleisten zu können, verwendet das Projekt hierbei WebAssembly. Dies erlaubt es, das Projekt in Rust entwickeln zu können. 
+
+Das Projekt gliedert sich dabei in Grobe Teile:
+* Design
+  * Gamedesign
+  * Grafikdesign
+  * Animationen
+  * Sounddesign
+  * Leveldesign
+* Programmierung
+  * Frontend
+  * Backend
+  * Gamelogik
