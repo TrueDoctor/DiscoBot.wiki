@@ -1,1 +1,1 @@
-Der Server ist in Rust geschrieben und soll über websockets mit den gameclients interagieren. Es ist bereits ein Lobbysystem mit spielvermittlung implementiert.
+Der Server ist in Rust geschrieben und soll über WebSockets mit den Gameclients interagieren. Es ist bereits ein Lobbysystem mit Spielvermittlung implementiert.
