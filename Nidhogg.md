@@ -2,6 +2,15 @@
 
 **Nidhogg** ist ein fechtbasiertes Duellkampspiel.
 
+### Dinge, die wir an Nidhogg cool finden
+siehe [Erste Brainstormingsession](/TrueDoctor/DiscoBot/wiki/Brainstorming-1)
+* Schnelligkeit (Adrenalin)
+* Erfordert Geschick
+* Kobis
+* Easy to learn, hard to master
+* simplistisch
+* keine Items
+
 ### Beispielbilder
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1c/Nidhogg_video_game_animated_gameplay.gif)
