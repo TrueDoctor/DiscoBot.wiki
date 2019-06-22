@@ -1,3 +1,5 @@
+## Zeit, Ort
+Unbekannt - ATIS
 ## Anwesende
 * Dennis
 * Jan
