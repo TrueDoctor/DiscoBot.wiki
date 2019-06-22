@@ -1,4 +1,4 @@
-Vielleicht kennt ihr ja das Spiel Nidhogg:
+Vielleicht kennt ihr ja das Spiel [Nidhogg](https://github.com/TrueDoctor/DiscoBot/wiki/Nidhogg)
 
 Dies ist ein kurzweiliges und sehr spaßiges Duellspiel.
 Es hat allerdings einige Nachteile:
