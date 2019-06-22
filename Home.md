@@ -1,8 +1,12 @@
+# Wichtige Anmerkung
+**Jedes Projektmitglied ist dazu aufgefordert, diese Wiki zu bearbeiten.**
+**Sie entwickelt sich zusammen mit diesem Projekt.**
+
 ## Wilkommen zum DiscoBot-Projekt
 
 Hier sind die relevanten Subkategorien
 * [Projektübersicht von Webhogg](/TrueDoctor/DiscoBot/wiki/Übersicht---Webhogg)
 
-# Wichtige Anmerkung
-Jedes Projektmitglied ist dazu aufgefordert, diese Wiki zu bearbeiten.
-Sie entwickelt sich zusammen mit dem Projekt.
+## Brainstorming Sessions
+1. [Erste Session](/TrueDoctor/DiscoBot/wiki/Brainstorming_1) (unbekanntes Datum)
+1. [Zweite Session](/TrueDoctor/DiscoBot/wiki/Brainstorming_2) (angesetzt an 24.06.2019)
