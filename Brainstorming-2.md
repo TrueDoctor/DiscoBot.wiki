@@ -9,5 +9,6 @@ Als Treffpunkt ist die Fachschaft Informatik ausgewählt.
 2. Was für Fähigkeiten besitzen diese?
 3. Welchen Artstyle wollen wir verwenden?
 4. Logo?
+5. Namensänderung
 
 **Erscheint zahlreich!**
