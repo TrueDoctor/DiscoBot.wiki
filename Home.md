@@ -9,4 +9,4 @@ Hier sind die relevanten Subkategorien
 
 ## Brainstorming Sessions
 1. [Erste Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-1) (unbekanntes Datum)
-1. [Zweite Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-2) (angesetzt an 24.06.2019)
+2. [Zweite Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-2) (angesetzt an 24.06.2019)
