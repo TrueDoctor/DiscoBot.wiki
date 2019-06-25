@@ -14,4 +14,5 @@ Hier sind die relevanten Subkategorien
 ## Mitmachen
 Ihr wollt am Projekt teilhaben, dann ist das kein Problem!
 Unter folgendem Link könnt ihr euch [eintragen](https://doodle.com/poll/vtb8feu47np7ry5s), um am Projekt mitzuwirken. 
-Euer Vorteil: Ihr lernt ein eigenes Projekt mit euren Kommilitonen aufzuziehen und sammelt dadurch große Praxiserfahrungen, die euch im späteren Berufsleben nur helfen können.
+
+Euer **Vorteil**: Ihr lernt ein eigenes Projekt mit euren Kommilitonen aufzuziehen und sammelt dadurch große Praxiserfahrungen, die euch im späteren Berufsleben nur helfen können.
