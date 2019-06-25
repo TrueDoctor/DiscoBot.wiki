@@ -11,6 +11,11 @@ Hier sind die relevanten Subkategorien
 1. [Erste Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-1) (unbekanntes Datum)
 2. [Zweite Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-2) (angesetzt an 24.06.2019)
 
+## Namensänderung
+Im 2. Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Clon!
+
+Deshalb können [hier](https://github.com/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) Vorschläge für Namen abgeben werden. In einem zukünftigen Brainstorming werden dann über die Vorschläge abgestimmt.
+
 ## Mitmachen
 Ihr wollt am Projekt teilhaben, dann ist das kein Problem!
 Unter folgendem Link könnt ihr euch [eintragen](https://doodle.com/poll/vtb8feu47np7ry5s), um am Projekt mitzuwirken. 
