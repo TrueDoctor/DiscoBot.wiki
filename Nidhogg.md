@@ -6,7 +6,7 @@
 siehe [Erste Brainstormingsession](/TrueDoctor/DiscoBot/wiki/Brainstorming-1)
 * Schnelligkeit (Adrenalin)
 * Erfordert Geschick
-* Kobis
+* Kombis
 * Easy to learn, hard to master
 * simplistisch
 * keine Items
