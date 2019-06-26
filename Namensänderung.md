@@ -5,7 +5,7 @@ Im 2. Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. We
 Im Folgenden können alle, die eine kreativen Namen für das Spiel haben, diesen hinschreiben. In einem zukünftigen Brainstorming wird dann über die Namen abgestimmt.
 
 ## Namensliste
-- Webhoog
+- Webhogg
 - Ratatosk (nordische Mythologie, Nidhogg)
 - Overkill
 - Ragnarök
