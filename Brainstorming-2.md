@@ -4,6 +4,14 @@ Der Termin für die zweite Brainstormingsession ist abgeschlossen.
 Geplant für den Termin ist der Montag − 24.06.2019 um 17:30 vor dem Lila-Pause-Stammtisch.
 Als Treffpunkt ist die Fachschaft Informatik ausgewählt.
 
+## Tops
+1. Kurzeinführung
+2. Was sind die Charaktere
+3. Propaganda
+4. Welcher Artstyle
+5. Namensänderung
+6. Logo
+
 ## Ergebnis
 
 Das Ergebnis muss noch umgebrochen werden.
