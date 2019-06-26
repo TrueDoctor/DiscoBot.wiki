@@ -13,7 +13,7 @@ Hier sind die relevanten Subkategorien
 3. [Dritte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-3) (angesetzt an 01.07.2019)
 
 ## Namensänderung
-Im 2. Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Clon!
+Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Clon!
 
 Deshalb können [hier](https://github.com/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) Vorschläge für Namen abgeben werden. In einem zukünftigen Brainstorming werden dann über die Vorschläge abgestimmt.
 
