@@ -6,20 +6,20 @@ Fragen, die wir uns am Anfang stellen, sind z.B.:
 * Wie bewegen sich die Charaktere?
 * Was sind besondere Eigenschaften und Fähigkeiten?
 
-Strichmänchen grafik    
+Strichmännchen Grafik    
  * Zauberer Zauberfaust    
  * Fechter    
- * Dieb Rauchbombe werfen - Messer kämpfen dolc werfen    
+ * Dieb Rauchbombe werfen - Messer kämpfen Dolch werfen    
  * Schild    
  * Gladiator setting    
- * assasin    
+ * Assassin    
  * Priester    
  *    
      
  Settings:    
- Castle    
- Futuristisch    
- gutes Steampunk    
+ * Castle    
+ * Futuristisch    
+ * gutes Steampunk    
      
      
  Timehogg  
