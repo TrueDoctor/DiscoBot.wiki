@@ -18,4 +18,5 @@ Folgende Animationen wurden mit *DragonBones* erstellt. Es handelt sich hierbei 
 ![](https://github.com/EliasSchaut/Ressources/blob/master/SickmanStehen.gif)
 
 ## Gepixelt
+![](https://github.com/EliasSchaut/Ressources/blob/master/NidhoggClassicStehenPixel.gif)
 ![](https://github.com/EliasSchaut/Ressources/blob/master/StickmanStehenPixel.gif)
