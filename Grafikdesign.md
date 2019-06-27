@@ -15,7 +15,7 @@ Hier kann jeder, der einen kreativen **neuen** Charakterentwurf besitzt, diesen 
 
 | ![Strichmännchen](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Stickman.png) | ![Schwarzer Stirnbandkerl](https://github.com/EliasSchaut/Ressources/blob/master/Designs/BlackHeadbandMan.png)
 |:--: | :--:|
-| *Strichmännchen* | *Schwarzer Stirnbandkerl* |
+| *Strichpersönchen* | *Schwarze Stirnbandperson* |
 
 | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | 
 |:--:| 
