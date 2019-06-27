@@ -19,4 +19,4 @@ Hier kann jeder, der einen kreativen **neuen** Charakterentwurf besitzt, diesen 
 
 | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | 
 |:--:| 
-| *Zauberer* |
+| *Zauberer\*Zauberin* |
