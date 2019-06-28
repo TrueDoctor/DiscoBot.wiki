@@ -9,6 +9,13 @@ Aktuell geplant ist es, ein Knochenmodell zu verwenden, also quasi eine Puppe zu
 # Charakterentwürfe
 Hier kann jeder, der einen kreativen **neuen** Charakterentwurf besitzt, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr [hier](https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entw%C3%BCrfe-sammeln)!
 
+### Anforderungen des Grafikdesigns:
+Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber fürs Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
+- Keine Konturen oder sonstige feine Linien 
+- Texturen sollten eine ausreichende Größe besitzen, damit sie verpixelt gut erkennbar bleiben
+
+## Entwürfe
+
 | ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
 |:--:| 
 | *Klassischer Nidhoggcharakter* |
