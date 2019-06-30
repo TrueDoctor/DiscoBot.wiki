@@ -27,3 +27,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | 
 |:--:| 
 | *Zauberer\*Zauberin* |
+
+| ![Jäger](https://github.com/EliasSchaut/Ressources/blob/master/Designs/J%C3%A4gerPixel.jpg) | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ZaubererPixel.jpg) | ![Dieb](https://github.com/EliasSchaut/Ressources/blob/master/Designs/DiebPixel.jpg)|
+|:--:|:--:|:--:|
+| *Jäger Strichpersönchen* | *Zauberer Strichpersönchen* | *Dieb Strichpersönchen* |
