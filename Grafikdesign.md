@@ -7,10 +7,10 @@ Aktuell geplant ist es, ein Knochenmodell zu verwenden, also quasi eine Puppe zu
 | ![](https://media.discordapp.net/attachments/591665989146509339/591677838655094821/character.jpg) | ![](https://media.discordapp.net/attachments/591665989146509339/591677886235279367/character_pixel.jpg) |
 
 # Charakterentwürfe
-Hier kann jeder, der einen kreativen **neuen** Charakterentwurf besitzt, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr [hier](https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entw%C3%BCrfe-sammeln)!
+Hier können alle, die einen kreativen **neuen** Charakterentwurf besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr [hier](https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entw%C3%BCrfe-sammeln)!
 
 ### Anforderungen des Grafikdesigns:
-Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber fürs Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
+Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
 - Keine Konturen oder sonstige feine Linien 
 - Texturen sollten eine ausreichende Größe besitzen, damit sie verpixelt gut erkennbar bleiben
 
