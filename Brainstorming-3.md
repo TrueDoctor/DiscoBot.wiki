@@ -6,3 +6,5 @@ Als Treffpunkt ist die Info-Bib Raum 001.7 ausgewählt.
 
 ## Tops
 1. Einsteigern beim Einstieg helfen
+2. Designanforderungen an die Charakter
+3. Brainstorming über generelle Animationen der Charaktere
