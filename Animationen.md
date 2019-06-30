@@ -2,9 +2,9 @@ Für die Animation ist derzeit angedacht, die Animationssoftware [DragonBones](h
 
 
 # Einstieg
-Wer sich überlegt, bei Animation mitzumachen, kann sich unter [Teilnehmende](#Teilnehmende) mit seinem Namen eintragen. Wenn sich genug Leute eingetragen haben, biete ich eine Einweisung in das Programm DragonBones an. Dieses Treffen ist allgemein sehr empfehlenswert für alle Einsteigenden, da ich euch hier erklären kann, was genau ihr tun könnt bzw. den aktuellen Stand erläutern kann. 
+Wer sich überlegt, bei Animation mitzumachen, kann sich unter [Teilnehmende](#Teilnehmende) mit seinem Namen eintragen. Wenn sich genug Leute eingetragen haben, bietet Elias eine Einweisung in das Programm DragonBones an. Dieses Treffen ist allgemein sehr empfehlenswert für alle Einsteigenden, da Elias euch hier erklären kann, was genau ihr tun könnt bzw. den aktuellen Stand erläutern kann. 
 
-Das Treffen wird voraussichtlich immer Donnerstags um 16:00 Uhr in der ATIS stattfinden, aber Zeit und Ort werde ich bei einem stattfindenden Treffen immer dazuschreiben. Falls du nicht kommen kannst, dann schreib dies bei deinem Namen dazu. Dann kann man über Discord über einen anderen Termin diskutieren.
+Das Treffen wird voraussichtlich immer Donnerstags um 16:00 Uhr in der ATIS stattfinden, aber Zeit und Ort wird Elias bei einem stattfindenden Treffen immer dazuschreiben. Falls du nicht kommen kannst, schreib dies bei deinem Namen dazu. Dann kann man über Discord über einen anderen Termin diskutieren.
 
 Bisher sind zu wenig Teilnehmende eingetragen und es wird **kein** Treffen stattfinden!
 ## Teilnehmende
