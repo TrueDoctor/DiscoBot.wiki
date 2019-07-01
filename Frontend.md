@@ -17,7 +17,6 @@ Getestet wird auf der neuesten Version von Chromium (state 22.06.2019: 74.0.3729
 
 #### Implementation von shared memory in threads
 
-Aktuell scheint die Arbeit an [SharedArrayBuffers](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer) leider unter Anderem wegen [spectre](https://meltdownattack.com/) zu hinken.
 Die Idee ist, den [Speicher](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Memory) zwischen den beiden in den verschiedenen Workern laufenden Webassembly Instanzen zu teilen:
 
 ![](https://cdn.discordapp.com/attachments/591662466933719066/595043448776556545/Diagram.png)
