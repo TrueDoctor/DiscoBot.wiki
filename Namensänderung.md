@@ -12,3 +12,6 @@ Im Folgenden kann **jeder**, der einen kreativen Namen für das Spiel hat, diese
 - Ragnarök
 - Rustnarök
 - Irgendwas mit Mars/Ares (wegen Gott des Krieges und *Rust on Mars*)
+- Rask (Ausgesprochen Rusk)
+- Rusk
+- Rupps Büro mit Eichhörnchen und Rust
