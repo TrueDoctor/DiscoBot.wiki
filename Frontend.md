@@ -33,5 +33,14 @@ let sharedMemory = new WebAssembly.Memory({
 ```
 dieser wird dann über `worker.postMessage(sharedMemory);` an die Worker geschickt. Diese übergieben den sharedMemony an die von *wasm-bindgen* generierten init-Funktion. Damit die init-Funktion als zweites Argument den sharedMemory nimmt, muss die wasm binary entsprechend gelinkt werden. Das klappt leider bisher noch nicht so ganz… hierfür ist **help acquired!**
 
+Im Disassembly mit shared memory sind vor allem folgende Zeilen auffällig:
+```wat
+(import "env" "memory" (memory $0 (shared 17 20)))
+(data (i32.const 1048576)
+"[…]"
+)
+```
+Irgendweshalb versucht wasm "memory" aus "env", statt wie es sollte aus "wbg" zu laden.
+
 ### See Also
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
