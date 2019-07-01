@@ -1,8 +1,8 @@
 ## Motivation
 
-Im 2. Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach **Clon**!
+Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach **Klon**!
 
-Im Folgenden können alle, die eine kreativen Namen für das Spiel haben, diesen hinschreiben. In einem zukünftigen Brainstorming wird dann über die Namen abgestimmt.
+Im Folgenden kann **jeder**, der einen kreativen Namen für das Spiel hat, diesen hinschreiben. In einem zukünftigen Brainstorming wird über die Namen abgestimmt.
 
 ## Namensliste
 - Webhogg
