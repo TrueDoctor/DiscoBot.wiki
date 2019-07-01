@@ -1,5 +1,5 @@
 Der Frontend ist in Javascript und Rust(WebAssembly) geschrieben.
-Es wird ohne [emscripten](https://en.wikipedia.org/wiki/Emscripten) kompiliert, sondern stattdessen mit [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen).
+Es wird ohne [emscripten](https://en.wikipedia.org/wiki/Emscripten) kompiliert, sondern stattdessen über wasm32-unknown-unknown und anschließend mit [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen) bearbeitet.
 
 ### Entwicklungsort
 
