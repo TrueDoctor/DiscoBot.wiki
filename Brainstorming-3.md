@@ -5,6 +5,8 @@ Als Treffpunkt ist die Info-Bib Raum 001.7 ausgewählt.
 Über Zeit und Ort kann aber jederzeit in Discord diskutiert werden.
 
 ## Tops
-1. Einsteigern beim Einstieg helfen
-2. Designanforderungen an die Charakter
-3. Brainstorming über generelle Animationen der Charaktere
+1. Einsteigenden beim Einstieg helfen
+2. Designanforderungen an die Charakter klären
+3. Konkretere Designrichtung der Charaktere klären
+4. Brainstorming über generelle Animationen der Charaktere
+5. Neue Ideen zur Namensänderung
