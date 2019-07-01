@@ -14,11 +14,11 @@ Als Treffpunkt ist die Info-Bib Raum 001.7 ausgewählt.
 Zusammenfassung:
 
 Anwesende:
-Jan
-Elias
-Niklas
-Markus
-Anna (ab 17:53)
+* Jan
+* Elias
+* Niklas
+* Marcus
+* Anna (ab 17:53)
 
 Redeleitung: Elias
 Protokoll: Dennis
@@ -30,7 +30,7 @@ TOP 1: Einsteigenden beim Einstieg helfen
 * Dennis: Projects für die Kategorien erstellen
 * Jan: Abeitsschritte dokumentieren
 * Dennis: Help Point/Wilkommen auf dem Discord erstellen
-* Markus: Hat sich in doodle eingetragen und sich die respiktiven Wiki einträge angesehen Nicht discord -> Discord nicht präsent -> Leere chats abschreckend -> Anfangstext
+* Marcus: Hat sich in doodle eingetragen und sich die respiktiven Wiki einträge angesehen Nicht discord -> Discord nicht präsent -> Leere chats abschreckend -> Anfangstext
 * Jan: Inaktive Leute könnten ein Problem sein -> Methoden entwickeln, um diese einzubinden
 
 TOP 2: Designanforderungen an die Charakter klären
