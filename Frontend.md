@@ -41,6 +41,49 @@ Im Disassembly mit shared memory sind vor allem folgende Zeilen auffällig:
 )
 ```
 Irgendweshalb versucht wasm "memory" aus "env", statt wie es sollte aus "wbg" zu laden.
+Eine nichtzufriedenstellende vorrübergehende Lösung ist, im wasm code alle Vorkommen von "env" mit "wbg" auszutauschen.
+Kompilert wird das ganze vereinfacht mit:
+```bash
+cargo build --target wasm32-unknown-unknown
+wasm-bindgen --remove-producers-section --remove-name-section
+# wichtig ist hier das --enable-threads
+wasm-opt --memory-packing --remove-memory --remove-unused-brs --enable-threads -Oz
+# ersetze alle Vorkommen von "env" mit "wbg"
+python replace-wbg.py
+```
+wobei der Linker (wahrscheinlich `wasm-ld`, konnte ich aber nicht näher identifizieren) mit folgenden Argumenten ausgeführt wird (als Hilfe kann man einfach `wasm-ld --help` eingeben):
+```bash
+wasm-ld --no-entry
+        --allow-undefined
+        --strip-all
+        --export-dynamic
+        --import-memory  # WICHTIG
+        --shared-memory  # WICHTIG
+        --max-memory=1073741824  # (2^30) WICHTIG
+        --threads  # NICHT wichtig. Der Linker läuft nur multi-threaded
+```
+Die Linkerargumente werden unter `.cargo/config` spezifiziert.
+Entscheidend ist, dass man nicht code-kiddy-mäßig einfach irgendwelche Internetforen rezitiert (\*hust\* https://github.com/K0IN/WebassemblySimpleMultithreading/blob/master/compile.bat) und `--import-table` als Argument mitangibt, ohne zu wissen, was das eigentlich ist ([WebAssembly.Table](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/Table)).
+
+Und YAAAY 🎉 wir haben einen `RuntimeError`:
+
+```
+Uncaught (in promise) RuntimeError: unreachable
+    at wasm-function[67]:445
+    at wasm-function[28]:15
+    at Function.__exports.start_graphics (http://localhost:8080/bin/webhogg-wasm.js:28:21)
+    at http://localhost:8080/pkg/worker.js:11:26
+(anonymous) @ wasm-0004bcba-67:195
+(anonymous) @ wasm-0004bcba-28:8
+__exports.start_graphics @ webhogg-wasm.js:28
+(anonymous) @ worker.js:11
+Promise.then (async)
+onmessage @ worker.js:8
+```
+Das ist insofern „besser“, als dass kein Compiler Fehler mehr erscheint…
+
+weiteres bei Zeiten
+<hr />
 
 ### See Also
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
