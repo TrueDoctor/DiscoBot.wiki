@@ -16,6 +16,39 @@ https://github.com/TrueDoctor/DiscoBot/tree/wasm/webhogg/wasm
 Aktuell wird leider *nicht* Firefox (selbst nicht die nightly versionen) unterstützt, weil dieser keine ausreichend ausgeprägte Unterstützung für die OffscreenCanvas-Technologie bietet.
 Getestet wird auf der neuesten Version von Chromium (state 22.06.2019: 74.0.3729) und Chrome Beta.
 
+### Installation
+Ihr wollt Ratatosk bei euch lokal bauen und hosten? Kein Problem! (\*hüstel\*) \
+Es werden nur folgende Dinge benötigt:
+- Rust
+- Cargo (normalerweise beim Rust-Paket dabei)
+- Ein anständiges Betriebssystem, das `bash` unterstützt (im besten Falle [Arch Linux](https://wiki.archlinux.org/index.php/Arch_Linux))
+- `wasm-bindgen`, ein Tool zum generieren von Bindings für WebAssembly
+- das binaryen-Paket (`binaryen-git` im AUR) für wasm-opt
+- ein webserver (python geht natürlich auch)
+- der Einfachheit halber auch rustup
+
+Ihr clonet euch das Projekt mit `git clone https://github.com/TrueDoctor/DiscoBot`.
+Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/wasm` liegt das webhogg Frontend.
+Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `bash build`).
+Fertig! Jetzt muss nur noch ein Server gehostet werden.
+Am einfachsten geht das über das Python-Modul `http.server`, also ruft ihr `python3 -m http.server <port>` laufen
+und könnt jetzt in eurem Chromium unter `http://localhost:<port>` euer Werk bestaunen.
+
+Prost!
+
+#### Was, wenn ich einen Buildfehler habe?
+Tja Pech gehabt.<br>
+Naja ihr habt immernoch die möglichkeit Jan zu PMmen, aber das ist nicht nötig, wenn ihr folgenden Fehler habt:
+```
+it looks like the Rust project used to create this wasm file was linked against
+a different version of wasm-bindgen than this binary:
+
+  rust wasm file: w.x.yz
+     this binary: a.b.cd (blablabla)
+```
+wichtig ist, dass die von euch installierte Version von `wasm-bindgen` die gleiche ist, wie die, die in `Cargo.toml` steht.
+Das heißt, ihr habt zwei Möglichkeiten: ihr schreibt in die `Cargo.toml` eure Version von `wasm-bindgen -V` oder ihr up-/downdatet eurer wasm-bindgen auf die Version im `Cargo.toml`
+
 ### Aktuelle Themen
 
 #### Implementation von shared memory in threads
