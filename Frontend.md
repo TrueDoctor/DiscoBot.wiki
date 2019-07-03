@@ -67,25 +67,18 @@ let sharedMemory = new WebAssembly.Memory({
          shared: true
 });
 ```
-dieser wird dann über `worker.postMessage(sharedMemory);` an die Worker geschickt. Diese übergieben den sharedMemony an die von *wasm-bindgen* generierten init-Funktion. Damit die init-Funktion als zweites Argument den sharedMemory nimmt, muss die wasm binary entsprechend gelinkt werden. Das klappt leider bisher noch nicht so ganz… hierfür ist **help acquired!**
+dieser wird dann über `worker.postMessage(sharedMemory);` an die Worker geschickt. Diese übergieben den sharedMemony an die von *wasm-bindgen* generierten init-Funktion. Damit die init-Funktion als zweites Argument den sharedMemory nimmt, muss die wasm binary entsprechend gelinkt werden. Das klappt leider bisher noch nicht so ganz… hierfür ist **nachwievor help acquired!**
 
-Im Disassembly mit shared memory sind vor allem folgende Zeilen auffällig:
+Im Disassembly mit shared memory ist vor allem folgende Zeile wichtig:
 ```wat
-(import "env" "memory" (memory $0 (shared 17 20)))
-(data (i32.const 1048576)
-"[…]"
-)
+(import "wbg" "memory" (memory $1 (shared 17 16384)))
 ```
-Irgendweshalb versucht wasm "memory" aus "env", statt wie es sollte aus "wbg" zu laden.
-Eine nichtzufriedenstellende vorrübergehende Lösung ist, im wasm code alle Vorkommen von "env" mit "wbg" auszutauschen.
 Kompilert wird das ganze vereinfacht mit:
 ```bash
 cargo build --target wasm32-unknown-unknown
 wasm-bindgen --remove-producers-section --remove-name-section
 # wichtig ist hier das --enable-threads
 wasm-opt --memory-packing --remove-memory --remove-unused-brs --enable-threads -Oz
-# ersetze alle Vorkommen von "env" mit "wbg"
-python replace-wbg.py
 ```
 wobei der Linker (wahrscheinlich `wasm-ld`, konnte ich aber nicht näher identifizieren) mit folgenden Argumenten ausgeführt wird (als Hilfe kann man einfach `wasm-ld --help` eingeben):
 ```bash
