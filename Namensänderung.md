@@ -7,7 +7,7 @@ Im Folgenden kann **jeder**, der einen kreativen Namen für das Spiel hat, diese
 ## Namensliste
 - Webhogg
 - Ratatosk (nordische Mythologie, Nidhogg)
-(https://www.wunderweib.de/assets/styles/article_image/public/field/image/129/eichhoernchen-baby.jpg?itok=ZnIfw2k6)
+![](https://www.wunderweib.de/assets/styles/article_image/public/field/image/129/eichhoernchen-baby.jpg?itok=ZnIfw2k6=52x)
 - Overkill
 - Ragnarök
 - Rustnarök
