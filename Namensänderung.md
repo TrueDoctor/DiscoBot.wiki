@@ -2,10 +2,10 @@
 
 Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach **Klon**!
 
-Im Folgenden kann **jeder**, der einen kreativen Namen für das Spiel hat, diesen hinschreiben. In einem zukünftigen Brainstorming wird über die Namen abgestimmt.
+Hier können **alle** kreative Namen für das Spiel sammeln. In einem zukünftigen Brainstorming wird über die Namen abgestimmt.
 
 ## Domains
-Auch zu beachten, sind dabei noch verfügbare und bezahlbare domains:
+Auch zu beachten, sind dabei noch verfügbare und bezahlbare Domains:
 - rask.(pro/space/icu)
 - ratatosk.(viele)
 - webhogg.(alles)
@@ -13,7 +13,7 @@ Auch zu beachten, sind dabei noch verfügbare und bezahlbare domains:
 ## Namensliste
 - Webhogg
 - Ratatosk (nordische Mythologie, Nidhogg)
-![](https://www.wunderweib.de/assets/styles/article_image/public/field/image/129/eichhoernchen-baby.jpg?itok=ZnIfw2k6=52x)
+![OOOh ein Eichhööörncheeen!!](https://www.wunderweib.de/assets/styles/article_image/public/field/image/129/eichhoernchen-baby.jpg?itok=ZnIfw2k6=52x)
 - Overkill
 - Ragnarök
 - Rustnarök
