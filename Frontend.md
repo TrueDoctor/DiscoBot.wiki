@@ -85,6 +85,43 @@ onmessage @ worker.js:8
 ```
 Das ist insofern „besser“, als dass kein Compiler Fehler mehr erscheint…
 
+Jetzt gilt es, den Fehler einzugrenzen.
+Nach vielem herumprobieren merkt man, dass Aufrufe nach Javascript, wie z.B. `console.log` und `static`-Variablen
+ein buggy Verhalten haben. Das macht es natürlich schwer zu debuggen.
+Aber es gibt immernoch die möglichkeit, dass exportierte Funktionen Werte zurückgeben.
+Also lasse ich die in der Schleife laufenden Funktionen `loop_graphics` und `loop_logic` einen Werte zurückgeben, um so eine Interaktion zwischen Nutzerebene und wasm herzustellen.
+Hier ein Beispiel, um zu demonstrieren, dass shared memory tatsächlich funktioniert:
+```rust
+#[wasm_bindgen]
+pub fn loop_logic(val: usize) -> u32 {
+    unsafe {
+        let b: Box<u32> = Box::from_raw(64000 as *mut u32);
+        let b = Box::leak(b);
+        *b
+    }
+}
+#[wasm_bindgen]
+pub fn loop_graphics(val: usize) -> u32 {
+    unsafe {
+        let b: Box<u32> = Box::from_raw(64000 as *mut u32);
+        let b = Box::leak(b);
+        *b += 1;
+        *b
+    }
+}
+```
+und in der Ausgabe sieht man, dass logic den Wert tatsächlich auslesen kann:
+```
+worker.js:25 logic counter:  0
+worker.js:18 graphics counter:  1
+worker.js:25 logic counter:  1
+worker.js:18 graphics counter:  2
+worker.js:25 logic counter:  2
+worker.js:18 graphics counter:  3
+worker.js:25 logic counter:  3
+worker.js:18 graphics counter:  4
+worker.js:25 logic counter:  4
+```
 <hr />
 
 ### See Also
