@@ -9,6 +9,7 @@ Auch zu beachten, sind dabei noch verfügbare und bezahlbare Domains:
 - rask.(pro/space/icu)
 - ratatosk.(viele)
 - webhogg.(alles)
+- dipsa.xyz
 
 ## Namensliste
 - Webhogg
