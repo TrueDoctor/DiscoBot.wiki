@@ -148,7 +148,59 @@ worker.js:25 logic counter:  3
 worker.js:18 graphics counter:  4
 worker.js:25 logic counter:  4
 ```
-<hr />
 
+Wenn man jetzt in den wasm code sieht, dann erkennt man, dass er stark geschrumpft und übersichtlicher geworden ist:
+```wat
+(module
+ (type $0 (func (param i32)))
+ (type $1 (func (param i32) (result i32)))
+ (type $2 (func))
+ (import "wbg" "memory" (memory $1 (shared 17 16384)))
+ (import "wbg" "__wbindgen_object_drop_ref" (func $fimport$0 (param i32)))
+ (export "start_graphics" (func $0))
+ (export "loop_graphics" (func $1))
+ (export "start_logic" (func $3))
+ (export "loop_logic" (func $2))
+ (func $0 (; 1 ;) (type $0) (param $0 i32)
+  (i32.store
+   (i32.const 64000)
+   (i32.const 0)
+  )
+  (if
+   (i32.ge_u
+    (local.get $0)
+    (i32.const 36)
+   )
+   (call $fimport$0
+    (local.get $0)
+   )
+  )
+ )
+ (func $1 (; 2 ;) (type $1) (param $0 i32) (result i32)
+  (i32.store
+   (i32.const 64000)
+   (local.tee $0
+    (i32.add
+     (i32.load
+      (i32.const 64000)
+     )
+     (i32.const 1)
+    )
+   )
+  )
+  (local.get $0)
+ )
+ (func $2 (; 3 ;) (type $1) (param $0 i32) (result i32)
+  (i32.load
+   (i32.const 64000)
+  )
+ )
+ (func $3 (; 4 ;) (type $2)
+  (nop)
+ )
+)
+```
+
+<hr />
 ### See Also
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
