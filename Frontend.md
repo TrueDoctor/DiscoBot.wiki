@@ -1,3 +1,6 @@
+#### **Diese Seite soll NICHT „Jan's Blog“ werden! Mitmachen tut nicht weh!**
+<hr />
+
 Der Frontend ist in Javascript und Rust(WebAssembly) geschrieben.
 Es wird ohne [emscripten](https://en.wikipedia.org/wiki/Emscripten) kompiliert, sondern stattdessen über wasm32-unknown-unknown und anschließend mit [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen) bearbeitet.
 
@@ -82,7 +85,6 @@ onmessage @ worker.js:8
 ```
 Das ist insofern „besser“, als dass kein Compiler Fehler mehr erscheint…
 
-weiteres bei Zeiten
 <hr />
 
 ### See Also
