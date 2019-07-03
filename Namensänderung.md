@@ -5,7 +5,7 @@ Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutier
 Hier können **alle** kreative Namen für das Spiel sammeln. In einem zukünftigen Brainstorming wird über die Namen abgestimmt.
 
 ## Domains
-Auch zu beachten, sind dabei noch verfügbare und bezahlbare Domains:
+Auch zu beachten sind dabei noch verfügbare und bezahlbare Domains:
 - rask.(pro/space/icu)
 - ratatosk.(viele)
 - webhogg.(alles)
