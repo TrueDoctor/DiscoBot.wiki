@@ -4,6 +4,12 @@ Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutier
 
 Im Folgenden kann **jeder**, der einen kreativen Namen für das Spiel hat, diesen hinschreiben. In einem zukünftigen Brainstorming wird über die Namen abgestimmt.
 
+## Domains
+Auch zu beachten, sind dabei noch verfügbare und bezahlbare domains:
+- rask.(pro/space/icu)
+- ratatosk.(viele)
+- webhogg.(alles)
+
 ## Namensliste
 - Webhogg
 - Ratatosk (nordische Mythologie, Nidhogg)
