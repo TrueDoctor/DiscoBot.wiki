@@ -80,7 +80,7 @@ wasm-bindgen --remove-producers-section --remove-name-section
 # wichtig ist hier das --enable-threads
 wasm-opt --memory-packing --remove-memory --remove-unused-brs --enable-threads -Oz
 ```
-wobei der Linker (wahrscheinlich `wasm-ld`, konnte ich aber nicht näher identifizieren) mit folgenden Argumenten ausgeführt wird (als Hilfe kann man einfach `wasm-ld --help` eingeben):
+wobei der Linker (wahrscheinlich `wasm-ld`) mit folgenden Argumenten ausgeführt wird (als Hilfe kann man einfach `wasm-ld --help` eingeben):
 ```bash
 wasm-ld --no-entry
         --allow-undefined
@@ -112,10 +112,10 @@ onmessage @ worker.js:8
 Das ist insofern „besser“, als dass kein Compiler Fehler mehr erscheint…
 
 Jetzt gilt es, den Fehler einzugrenzen.
-Nach vielem herumprobieren merkt man, dass Aufrufe nach Javascript, wie z.B. `console.log` und `static`-Variablen
+Nach vielem herumprobieren merkt man, dass Aufrufe nach Javascript, wie z.B. `console.log` und nutzen von Strings
 ein buggy Verhalten haben. Das macht es natürlich schwer zu debuggen.
 Aber es gibt immernoch die möglichkeit, dass exportierte Funktionen Werte zurückgeben.
-Also lasse ich die in der Schleife laufenden Funktionen `loop_graphics` und `loop_logic` einen Werte zurückgeben, um so eine Interaktion zwischen Nutzerebene und wasm herzustellen.
+Also lassen wir die in der Schleife laufenden Funktionen `loop_graphics` und `loop_logic` Werte zurückgeben, um so eine Interaktion zwischen Nutzerebene und wasm herzustellen.
 Hier ein Beispiel, um zu demonstrieren, dass shared memory tatsächlich funktioniert:
 ```rust
 #[wasm_bindgen]
@@ -200,6 +200,47 @@ Wenn man jetzt in den wasm code sieht, dann erkennt man, dass er stark geschrump
  )
 )
 ```
+
+Globale Variablen sind übrigens auch möglich und der Weg, wie wir ganze in Zukunft wohl handeln wollen:
+```rust
+static mut number: u32 = 0;
+
+#[wasm_bindgen]
+pub fn loop_logic(val: usize) -> u32 {
+    unsafe { number }
+}
+#[wasm_bindgen]
+pub fn loop_graphics(val: usize) -> u32 {
+    unsafe {
+        number += 1;
+        number
+    }
+}
+```
+
+Problematisch ist es allerdings im Moment noch, wenn ich `Mutex`es nutzen will:
+```rust
+static mut MEMORY: Option<Mutex<SharedMemory>> = None;
+
+pub unsafe fn init_memory() { MEMORY = SharedMemory::default() }
+```
+Das gibt aus unerklärlichen Gründen einen ```RuntimeError: unreachable```.
+Vermutlich ist der allocator an dem Schlamassel Schuld, dass so gut wie alles in der Ausführung einen ```RuntimeError``` wirft, aber wer weiß.
+Jan hat bereits versucht, den allocator auf ```wee_alloc``` zu wechseln, aber das hat nichts geändert, außer dass die binary 5KB größer wurde…
+
+Jan ist seeehr verwirrt :confused: 
+
+:cry:
+
+:sob:
+
+PLEEEEAAASEEEEE
+
+:cry:
+
+
+SOME HELP PLEEEAAASEEE! :sob: :sob: :sob: :sob:
+
 
 <hr />
 
