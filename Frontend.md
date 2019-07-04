@@ -5,10 +5,6 @@ Der Frontend ist in Javascript und Rust(WebAssembly) geschrieben.
 Es wird ohne [emscripten](https://en.wikipedia.org/wiki/Emscripten) kompiliert, sondern stattdessen über wasm32-unknown-unknown und anschließend mit [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen) bearbeitet.
 
 ### Entwicklungsort
-
-master-branch:
-https://github.com/TrueDoctor/DiscoBot/tree/master/webhogg/wasm
-
 wasm-branch:
 https://github.com/TrueDoctor/DiscoBot/tree/wasm/webhogg/wasm
 
@@ -19,20 +15,20 @@ Getestet wird auf der neuesten Version von Chromium (state 22.06.2019: 74.0.3729
 ### Installation
 Ihr wollt Ratatosk bei euch lokal bauen und hosten? Kein Problem! (\*hüstel\*) \
 Es werden nur folgende Dinge benötigt:
-- Rust
+- Rust oder rustup
 - Cargo (normalerweise beim Rust-Paket dabei)
-- Ein anständiges Betriebssystem, das `bash` unterstützt (im besten Falle [Arch Linux](https://wiki.archlinux.org/index.php/Arch_Linux))
+- Ein Betriebssystem, das `sh` unterstützt 
 - `wasm-bindgen`, ein Tool zum generieren von Bindings für WebAssembly
 - das binaryen-Paket (`binaryen-git` im AUR) für wasm-opt
 - ein webserver (python geht natürlich auch)
-- der Einfachheit halber auch rustup
 
 Ihr clonet euch das Projekt mit `git clone https://github.com/TrueDoctor/DiscoBot`.
 Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/wasm` liegt das webhogg Frontend.
-Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `bash build`).
+Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `sh build`).
 Fertig! Jetzt muss nur noch ein Server gehostet werden.
 Am einfachsten geht das über das Python-Modul `http.server`, also ruft ihr `python3 -m http.server <port>` laufen
-und könnt jetzt in eurem Chromium unter `http://localhost:<port>` euer Werk bestaunen.
+und könnt jetzt in eurem Chromium unter `http://localhost:<port>` euer Werk bestaunen. \
+**Wichtig** ist zurzeit noch, dass man den Offscreen Canvas unter chrome://flags/#enable-experimental-web-platform-features aktiviert.
 
 Prost!
 
