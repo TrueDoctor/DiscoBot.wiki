@@ -279,6 +279,36 @@ Allerdings kommt der unerwartete Output:
 …
 ```
 Das erste Byte ist richtig, aber der Rest sind einfach Nullen?! Was soll das?
+Wollen wir doch mal in den Code von `to_owned` sehen:
+```rust
+impl ToOwned for str {
+    fn to_owned(&self) -> String {
+        unsafe { String::from_utf8_unchecked(self.as_bytes().to_owned())
+    }
+}
+```
+Okay, dann sehen wir mal, wo der Fehler kommt. Bei `as_bytes`, `bytes.to_owned` oder bei `String::from_utf8_unchecked`?
+Probieren wir doch mal:
+```rust
+for &i in "hallo welt".as_bytes() {
+    logger::log_num(i.into());
+}
+```
+Output:
+```
+104
+97
+108
+108
+111
+32
+119
+101
+108
+116
+```
+Das ist exakt `"hallo welt"`. Hä?! \
+Aber wenigstens haben wir den Fehler auf `bytes.to_owned` und `String::from_utf8_unchecked` eingeschränkt.
 
 <hr />
 
