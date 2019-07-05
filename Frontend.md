@@ -237,6 +237,48 @@ PLEEEEAAASEEEEE
 
 SOME HELP PLEEEAAASEEE! :sob: :sob: :sob: :sob:
 
+<hr />
+
+Okay... :disappointed_relieved: \*phew\* durchatmen.
+
+Wenn wir debuggen wollen, können wir leider nicht `console.log(&str/String)` nutzen, aber
+irgendweshalb `console.log(u32)`. Aber immerhin haben wir jetzt irgendeine möglichkeit, zu debuggen.
+
+Schon einfache Dinge, wie Strings geben Fehler:
+:x:
+```rust
+// gibt einen Fehler!
+for i in "hallo welt".to_owned().bytes() {
+    logger::log_num(i.into());
+}
+```
+Während folgendes fehlerfrei läuft:
+:heavy_check_mark:
+```rust
+// läuft!
+for i in &[50, 60, 70, 80] {
+    logger::log_num(*i);
+}
+```
+Bei dem String-Beispiel ist wohl das `.to_owned` Schuld am Absturz, denn wenn wir den `.bytes()` Iterator über
+einen `&str` statt über einen `String` laufen lassen, stürzt das Programm nicht mehr ab:
+```rust
+// läuft!
+for i in "hallo welt".bytes() {
+    logger::log_num(i.into());
+}
+```
+Allerdings kommt der unerwartete Output:
+```
+104
+0
+0
+0
+0
+0
+…
+```
+Das erste Byte ist richtig, aber der Rest sind einfach Nullen?! Was soll das?
 
 <hr />
 
