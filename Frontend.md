@@ -288,6 +288,7 @@ impl ToOwned for str {
 }
 ```
 Okay, dann sehen wir mal, wo der Fehler kommt. Bei `as_bytes`, `bytes.to_owned` oder bei `String::from_utf8_unchecked`?
+#### `as_bytes`
 Probieren wir doch mal:
 ```rust
 for &i in "hallo welt".as_bytes() {
@@ -308,7 +309,110 @@ Output:
 116
 ```
 Das ist exakt `"hallo welt"`. Hä?! \
+Wenn wir uns den code von `as_bytes` ansehen:
+```rust
+pub fn as_bytes(&self) -> &[u8] {
+    &self.vec
+}
+```
+sehen wir, dass das wahrscheinlich auf das gleiche hinauskommt, wie auf einem hardcoded array zu iterieren.
+
 Aber wenigstens haben wir den Fehler auf `bytes.to_owned` und `String::from_utf8_unchecked` eingeschränkt.
+#### `bytes.to_owned`
+```rust
+impl<T: Clone> ToOwned for [T] {
+    #[cfg(not(test))]
+    fn to_owned(&self) -> Vec<T> {
+        self.to_vec()
+    }
+}
+```
+Also probieren wir doch mal:
+```rust
+for i in "hallo welt".as_bytes().to_owned() {
+    logger::log_num(i.into());              
+}
+```
+Fehler! :x:
+> :robot:: `Error located!`
+
+#### `[u8].to_vec`
+```rust
+#[cfg(not(test))]
+impl<T> [T] {
+    #[inline]
+    pub fn to_vec(&self) -> Vec<T> {
+        hack::to_vec(self)
+    }
+}
+```
+```rust
+mod hack {
+    #[inline]
+    pub fn to_vec<T>(s: &[T]) -> Vec<T> {
+        let mut vector = Vec::with_capacity(s.len());
+        vector.extend_from_slice(s);
+        vector
+    }
+}
+```
+#### ist es etwa das `Vec::with_capacity`?
+```rust
+use crate::raw_vec::RawVec;
+impl<T> Vec<T> {
+    #[inline]
+    pub fn with_capacity(capacity: usize) -> Vec<T> {
+        Vec {
+            buf: RawVec::with_capacity(capacity),
+            len: 0,
+        }
+    }
+}
+```
+[`Global`](https://doc.rust-lang.org/alloc/alloc/struct.Global.html) ist der globale memory allocator
+```rust
+impl<T, A: Alloc> RawVec<T, A> {
+    fn allocate_in(cap: usize, zeroed: bool, mut a: A) -> Self {
+        unsafe {
+            let elem_size = mem::size_of::<T>();
+
+            let alloc_size = cap.checked_mul(elem_size).unwrap_or_else(|| capacity_overflow());
+            alloc_guard(alloc_size).unwrap_or_else(|_| capacity_overflow());
+
+            // handles ZSTs and `cap = 0` alike
+            let ptr = if alloc_size == 0 {
+                NonNull::<T>::dangling()
+            } else {
+                let align = mem::align_of::<T>();
+                let layout = Layout::from_size_align(alloc_size, align).unwrap();
+                let result = if zeroed {
+                    a.alloc_zeroed(layout)
+                } else {
+                    a.alloc(layout)
+                };
+                match result {
+                    Ok(ptr) => ptr.cast(),
+                    Err(_) => handle_alloc_error(layout),
+                }
+            };
+
+            RawVec {
+                ptr: ptr.into(),
+                cap,
+                a,
+            }
+        }
+    }
+}
+
+// gilt nur für den globalen Allocator!
+impl<T> RawVec<T, Global> {
+    #[inline]
+    pub fn with_capacity(cap: usize) -> Self {
+        RawVec::allocate_in(cap, false, Global)
+    }
+}
+```
 
 <hr />
 
