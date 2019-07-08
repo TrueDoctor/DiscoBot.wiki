@@ -92,6 +92,8 @@ Elias bespricht Gamelogik, Dennis geht die Liste der Eingetragenen durch und wir
                 ○ Soundtrack findet großen Anklang
                 ○ Vorstellung von Samuels Musik 
 
+Ende 19:40
+
 # TODO Jan WIKI formatieren
 		
 
