@@ -4,12 +4,13 @@ Als Treffpunkt ist die Info-Bib ausgewählt.
 
 Über Zeit und Ort kann aber jederzeit in Discord diskutiert werden.
 
-Reledeitung:
-Protokoll:
+Reledeitung: Dennis \
+Protokoll: Samuel
 
 ## Tops
 1. Aktueller Stand
 2. CI erklären (Dennis)
 3. ToDo System schaffen
 4. Domains für das Projekt
-5. Neue Ideen zur Namensänderung
+5. Musik (Samuel)
+6. Neue Ideen zur Namensänderung
