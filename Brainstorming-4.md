@@ -89,7 +89,10 @@ Elias bespricht Gamelogik, Dennis geht die Liste der Eingetragenen durch und wir
 		○ Vorabstimmung: einstimmige Zustimmung aller Anwesenden (siehe Protokoll-Anfang)
     5.       Musik/SFX
 		○ Vorstellung von Samuels Musik
-		
+                ○ Soundtrack findet großen Anklang
+                ○ Vorstellung von Samuels Musik 
+
+# TODO Jan WIKI formatieren
 		
 
 
