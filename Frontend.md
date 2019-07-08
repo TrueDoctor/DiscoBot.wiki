@@ -1,4 +1,4 @@
-#### **Diese Seite soll NICHT „Jan's Blog“ werden! Mitmachen tut nicht weh!** (*"Mitmachen tut nicht weh!"* bist du dir da sicher?)
+#### **Diese Seite soll NICHT „Jan's Blog“ werden! Mitmachen tut nicht weh!**
 <hr />
 
 Der Frontend ist in Javascript und Rust(WebAssembly) geschrieben.
