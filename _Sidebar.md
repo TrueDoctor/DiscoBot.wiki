@@ -1,14 +1,17 @@
 ## Navigationsleiste
 
-> [Main Page](/TrueDoctor/DiscoBot/wiki/Home) :octocat: \
-> [Brainstorming Sessions](/TrueDoctor/DiscoBot/wiki/Home#user-content-brainstorming-sessions) :thought_balloon: \
->       [Last Brainstorming](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) :arrow_backward: \
->       [Next Brainstorming](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) :arrow_forward: \
-> [Namensänderung](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) :pencil2:\
-> [Sound](/TrueDoctor/DiscoBot/wiki/Sounddesign) :headphones:\
-> [Grafikdesign](/TrueDoctor/DiscoBot/wiki/Grafikdesign) :person_fencing:\
-> [Animationen](/TrueDoctor/DiscoBot/wiki/Animationen) :walking_man::walking_woman:\
-> [Gamelogik](/TrueDoctor/DiscoBot/wiki/Gamelogik) :thinking: \
-> [Frontend](/TrueDoctor/DiscoBot/wiki/Frontend) :space_invader:\
-> [Backend](/TrueDoctor/DiscoBot/wiki/Backend) :desktop_computer:
+> ### **[Main Page :octocat:](/TrueDoctor/DiscoBot/wiki/Home)**
+> **Brainstorming**: \
+>       [Sessions Liste :page_with_curl:](/TrueDoctor/DiscoBot/wiki/Home#user-content-brainstorming-sessions) \
+>       [Last Brainstorming :arrow_backward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) \
+>       [Next Brainstorming :arrow_forward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) \
+>       [Namensänderung :pencil2:](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) \
+> **Design**: \
+>       [Sound :headphones:](/TrueDoctor/DiscoBot/wiki/Sounddesign) \
+>       [Grafikdesign :person_fencing:](/TrueDoctor/DiscoBot/wiki/Grafikdesign) \
+>       [Animationen :film_strip:](/TrueDoctor/DiscoBot/wiki/Animationen) \
+> **Programmierung**: \
+>       [Gamelogik](/TrueDoctor/DiscoBot/wiki/Gamelogik) \
+>       [Frontend :space_invader:](/TrueDoctor/DiscoBot/wiki/Frontend) \
+>       [Backend :desktop_computer:](/TrueDoctor/DiscoBot/wiki/Backend)
  
