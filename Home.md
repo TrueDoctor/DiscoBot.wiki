@@ -12,6 +12,7 @@ Hier sind die relevanten Subkategorien
 2. [Zweite Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-2) (angesetzt an 24.06.2019)
 3. [Dritte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-3) (angesetzt an 01.07.2019)
 4. [Vierte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) (angesetzt am 08.07.2019)
+5. [Fünfte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) (angesetzt am 15.07.2019)
 
 ## Namensänderung
 Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Klon!
