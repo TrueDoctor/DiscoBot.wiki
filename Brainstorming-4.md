@@ -14,20 +14,19 @@ Protokoll: Samuel
 4. Domains für das Projekt
 5. Musik (Samuel)
 6. Neue Ideen zur Namensänderung
-Anwesende:
-	- Dennis
-	- Jan
-	- Moritz
-	- Elias
-	- Niklas
-	- Samuel
+
+**Anwesende:**
+- Dennis
+- Jan
+- Moritz
+- Elias
+- Niklas
+- Samuel
 
 Redeleitung: Dennis \
 Protokoll: Samuel \
 Beginn: 17:45
-
-Tops:
-
+***
 ### 1. Aktueller Stand
 - Einleitung Dennis samt Begrüßung - Jan meckert das der Anzug fehlt
 - Kurzer ausweich zum Stolz der SPD
