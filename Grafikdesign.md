@@ -12,7 +12,9 @@ Hier können alle, die einen kreativen **neuen** Charakterentwurf besitzen, dies
 ### Anforderungen des Grafikdesigns:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
 - Keine Konturen oder sonstige feine Linien 
-- Texturen sollten eine ausreichende Größe besitzen, damit sie verpixelt gut erkennbar bleiben
+- Großflächige Details verwenden
+- Nearest neighbour Skalierung verwenden und kein Anti Aliasing
+- Nach belieben shading verwenden um Farbvarianz zu erzeugen
 
 ## Entwürfe
 
