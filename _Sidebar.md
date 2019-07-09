@@ -11,7 +11,7 @@
 >       [Grafikdesign :person_fencing:](/TrueDoctor/DiscoBot/wiki/Grafikdesign) \
 >       [Animationen :film_strip:](/TrueDoctor/DiscoBot/wiki/Animationen) \
 > **Programmierung**: \
->       [Gamelogik](/TrueDoctor/DiscoBot/wiki/Gamelogik) \
+>       [Gamelogik :gear:](/TrueDoctor/DiscoBot/wiki/Gamelogik) \
 >       [Frontend :space_invader:](/TrueDoctor/DiscoBot/wiki/Frontend) \
 >       [Backend :desktop_computer:](/TrueDoctor/DiscoBot/wiki/Backend)
  
