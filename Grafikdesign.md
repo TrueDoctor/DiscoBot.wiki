@@ -24,7 +24,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 
 | ![Strichmännchen](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Stickman.png) | ![Schwarzer Stirnbandkerl](https://github.com/EliasSchaut/Ressources/blob/master/Designs/BlackHeadbandMan.png)
 |:--: | :--:|
-| *Strichpersönchen* | *Schwarze Stirnbandperson* |
+| *Strichpersönchen* | *Ninja\*Kunoichi* |
 
 | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | 
 |:--:| 
@@ -34,6 +34,11 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 |:--:|:--:|:--:|
 | *Jäger\*In Strichpersönchen* | *Zauberer\*Zauberin Strichpersönchen* | *Dieb\*In Strichpersönchen* |
 
-| ![Zauberer2](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
+| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2Ungepixelt.png)| ![Zauberer2](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
+|:--:|:--:|
+| *Zauberer\*Zauberin Ungepixelt* | *Zauberer\*Zauberin* |
+
+### Charaktere in Scene
+| ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
 |:--:|
-| *Zauberer\*Zauberin* |
+| *Hintergrund mit Zauberer\*Zauberin* |
