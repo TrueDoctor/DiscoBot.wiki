@@ -14,7 +14,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 - Keine Konturen oder sonstige feine Linien 
 - Großflächige Details verwenden
 - Nearest neighbour Skalierung verwenden und kein Anti Aliasing
-- Nach belieben shading verwenden um Farbvarianz zu erzeugen
+- Unter keinen Umständen shading verwenden um Farbvarianz zu erzeugen
 
 ## Entwürfe
 
