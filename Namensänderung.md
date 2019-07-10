@@ -24,4 +24,4 @@ Auch zu beachten sind dabei noch verfügbare und bezahlbare Domains:
 - Rusk
 - Rupps Büro mit Eichhörnchen und Rust
 - [Dipsa](https://en.wikipedia.org/wiki/Dipsa) (weil Nidhogg auch ne Schlange aus der Mythologie ist)
-- Irox für iron oxide (rost)
+- Irox für iron oxide (Rost)
