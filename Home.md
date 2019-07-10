@@ -14,6 +14,16 @@ Hier sind die relevanten Subkategorien
 4. [Vierte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) (angesetzt am 08.07.2019)
 5. [Fünfte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) (angesetzt am 15.07.2019)
 
+## Gruppen Brainstorming
+Neben allgemeinen Brainstorming Sessions ist es auch wichtig, sich auch in den kleineren Gruppen zu treffen und auszutauschen. \
+Momentan findet lediglich eine Unterteilung zwischen Design und Programmierung statt.
+
+### Design Brainstorming
+1. [Erste Design-Session](/TrueDoctor/DiscoBot/wiki/Design-Session-1) (angesetzt am 11.07.2019)
+
+### Programmierung Brainstorming
+1. [Erste Programmierung-Session](/TrueDoctor/DiscoBot/wiki/Programmierung-Session-1)
+
 ## Namensänderung
 Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Klon!
 
