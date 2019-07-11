@@ -14,6 +14,7 @@ Strichmännchen Grafik
  * Gladiator setting    
  * Assassin    
  * Priester    
+ * Zombie (Waffe: er nimmt seinen linken Arm in die rechte Hand und vermöbelt damit seine Gegner)
  *    
      
  Settings:    
