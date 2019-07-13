@@ -14,7 +14,8 @@ Protokoll: Samuel
 4. Domains für das Projekt
 5. Musik (Samuel)
 6. Neue Ideen zur Namensänderung
-Anwesende:
+
+### Anwesende:
 	- Dennis
 	- Jan
 	- Moritz
