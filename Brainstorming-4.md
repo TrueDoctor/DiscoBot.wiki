@@ -16,12 +16,14 @@ Protokoll: Samuel
 6. Neue Ideen zur Namensänderung
 
 ### Anwesende:
-	- Dennis
-	- Jan
-	- Moritz
-	- Elias
-	- Niklas
-	- Samuel
+
+- Dennis
+- Jan
+- Moritz
+- Elias
+- Niklas
+- Samuel
+
 Redeleitung liegt bei Dennis
 Protokoll: Samuel
 
