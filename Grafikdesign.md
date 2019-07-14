@@ -7,7 +7,7 @@ Aktuell geplant ist es, ein Knochenmodell zu verwenden, also quasi eine Puppe zu
 | ![](https://media.discordapp.net/attachments/591665989146509339/591677838655094821/character.jpg) | ![](https://media.discordapp.net/attachments/591665989146509339/591677886235279367/character_pixel.jpg) |
 
 # Charakterentwürfe
-Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem für eine\*n **Dieb\*in**) besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entwürfe-sammeln 
+Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem für eine\*n **Dieb\*in**) besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll.
 
 Desweiteren findet ihr auch ab sofort alle Entwurfsdateien unter folgendem Link. Dabei sind *alle*, die Entwürfe erstellen, dazu aufgefordert, diese auch sinnvoll dort zu speichern:
 https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
@@ -17,15 +17,23 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 - Keine Konturen oder sonstige feine Linien 
 - Großflächige Details verwenden
 - Nearest neighbour Skalierung verwenden und kein Anti Aliasing
-- Transparenz darf **nicht** genutzt werden
-- Farbvarianz kann ein Bild spannender machen:
-  - Farbverläufe sind oft besser als monotone Farbflächen, können aber auch unnatürlich wirken
-  - Durch Verwischen mit Hand kann auch Farbvarianz erzeugt werden
-  - Verrauschen könnte auch eine Möglichkeit sein, gut aussehende Farbflächen zu erzeugen, die nicht monoton erscheinen sollen
-- Definierte Ränder in Pixelgrafiken können gut aussehen, müssen aber auch nicht zwingend umgesetzt werden
+- Unter keinen Umständen shading verwenden um Farbvarianz zu erzeugen
 
 ## Entwürfe
-Ab sofort 
+
+Ab sofort werden im Zuge des Fokuses auf Dieb\*in-Entwürfe hier zur besseren Übersicht nur noch diese gezeigt (die restlichen Entwürfe sind auskommentiert). Wer sich dennoch die anderen anschauen, oder bearbeiten möchte, kann diese natürlich jederzeit über folgenden Link erreichen:
+https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
+
+***
+
+| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefD3.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefPixel.png) |
+|:--:|:--:|:--:|:--:|:--:|
+| *ThiefA* | *ThiefB* | *ThiefC* | *ThiefD* | *ThiefE* |
+
+
+
+
+<!--
 | ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
 |:--:| 
 | *Klassischer Nidhoggcharakter* |
@@ -38,7 +46,7 @@ Ab sofort
 |:--:| 
 | *Zauberer\*Zauberin* |
 
-| ![Jäger](https://github.com/EliasSchaut/Ressources/blob/master/Designs/J%C3%A4gerPixel.jpg) | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ZaubererPixel.jpg) | ![Dieb](https://github.com/EliasSchaut/Ressources/blob/master/Designs/DiebPixel.jpg)|
+| ![Jäger](https://github.com/EliasSchaut/Ressources/blob/master/Designs/HunterPixel.png) | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/WizardPixel.png) | ![Dieb](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefPixel.png)|
 |:--:|:--:|:--:|
 | *Jäger\*In Strichpersönchen* | *Zauberer\*Zauberin Strichpersönchen* | *Dieb\*In Strichpersönchen* |
 
@@ -50,4 +58,4 @@ Ab sofort
 ### Charaktere in Scene
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
 |:--:|
-| *Hintergrund mit Zauberer\*Zauberin* |
+| *Hintergrund mit Zauberer\*Zauberin* | -->
