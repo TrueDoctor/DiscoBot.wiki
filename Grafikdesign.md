@@ -26,7 +26,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 
 ## Entwürfe
 
-Ab sofort werden im Zuge des Fokuses auf Dieb\*in-Entwürfe hier zur besseren Übersicht nur noch diese gezeigt (die restlichen Entwürfe sind auskommentiert). Wer sich dennoch die anderen anschauen, oder bearbeiten möchte, kann diese natürlich jederzeit über folgenden Link erreichen:
+Ab sofort werden im Zuge des Fokus auf Dieb\*in-Entwürfe hier zur besseren Übersicht nur noch diese gezeigt (die restlichen Entwürfe sind auskommentiert). Wer sich dennoch die anderen anschauen, oder bearbeiten möchte, kann diese natürlich jederzeit über folgenden Link erreichen:
 https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
 
 ***
