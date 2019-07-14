@@ -32,11 +32,7 @@ https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
 ***
 
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefD3.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefPixel.png) |
-|:--:|:--:|:--:|:--:|:--:|
-| *ThiefA* | *ThiefB* | *ThiefC* | *ThiefD* | *ThiefE* |
-
-
-
+|-|-|-|-|-|
 
 <!--
 | ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
