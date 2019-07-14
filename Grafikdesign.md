@@ -17,7 +17,12 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 - Keine Konturen oder sonstige feine Linien 
 - Großflächige Details verwenden
 - Nearest neighbour Skalierung verwenden und kein Anti Aliasing
-- Unter keinen Umständen shading verwenden um Farbvarianz zu erzeugen
+- Transparenz darf **nicht** genutzt werden
+- Farbvarianz kann ein Bild spannender machen:
+  - Farbverläufe sind oft besser als monotone Farbflächen, können aber auch unnatürlich wirken
+  - Durch Verwischen mit Hand kann auch Farbvarianz erzeugt werden
+  - Verrauschen könnte auch eine Möglichkeit sein, gut aussehende Farbflächen zu erzeugen, die nicht monoton erscheinen sollen
+- Definierte Ränder in Pixelgrafiken können gut aussehen, müssen aber auch nicht zwingend umgesetzt werden
 
 ## Entwürfe
 
