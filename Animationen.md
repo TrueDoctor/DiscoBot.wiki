@@ -7,7 +7,7 @@ Das Treffen wird voraussichtlich immer Donnerstags um 16:00 Uhr in der ATIS stat
 # ToDos
 In diesem Bereich werden alle **ToDos** stehen, die momentan für *Animation* anstehen. Somit kann man gut den Überblick über die aktuellen Aufgaben beibehalten.
 
-## ToDo: Entwürfe für einen Dieb sammeln
+## ToDo: Entwürfe für eine\*n Dieb\*in sammeln
 Momentan stehen wir noch sehr am Anfang! \
 Es gilt erst einmal herauszufinden, wie überhaupt unsere Charaktere aussehen sollen. Was sich hier prima eignet sind Entwürfe. Es ist deutlich leichter, durch 20 verschiedene Charakter gehen zu können, um zu erkennen, was gut aussieht. Darum sind **alle** dazu eingeladen, **Entwürfe zu erstellen**.
 Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Grafikdesign#charakterentw%C3%BCrfe
