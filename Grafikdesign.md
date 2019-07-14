@@ -53,7 +53,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 | *Zauberer\*Zauberin Ungepixelt* | *Zauberer\*Zauberin* |
 
 
-### Charaktere in Scene
+### Charaktere in Szene
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
 |:--:|
 | *Hintergrund mit Zauberer\*Zauberin* |
