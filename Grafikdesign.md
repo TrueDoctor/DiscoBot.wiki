@@ -7,7 +7,10 @@ Aktuell geplant ist es, ein Knochenmodell zu verwenden, also quasi eine Puppe zu
 | ![](https://media.discordapp.net/attachments/591665989146509339/591677838655094821/character.jpg) | ![](https://media.discordapp.net/attachments/591665989146509339/591677886235279367/character_pixel.jpg) |
 
 # Charakterentwürfe
-Hier können alle, die einen kreativen **neuen** Charakterentwurf besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entwürfe-sammeln
+Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem für einen **Dieb**) besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entwürfe-sammeln 
+
+Desweiteren findet ihr auch ab sofort alle Entwurfsdateien unter folgendem Link. Dabei sind *alle*, die Entwürfe erstellen, dazu aufgefordert, diese auch sinnvoll dort zu speichern:
+https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
 
 ### Anforderungen an das Grafikdesign:
 Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später aber für das Spiel auf Pixelgrafik herunterskalieren werden. Deshalb sind folgende Dinge zu beachten:
@@ -17,7 +20,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 - Unter keinen Umständen shading verwenden um Farbvarianz zu erzeugen
 
 ## Entwürfe
-
+Ab sofort 
 | ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
 |:--:| 
 | *Klassischer Nidhoggcharakter* |
@@ -37,6 +40,7 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2Ungepixelt.png)| ![Zauberer2](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
 |:--:|:--:|
 | *Zauberer\*Zauberin Ungepixelt* | *Zauberer\*Zauberin* |
+
 
 ### Charaktere in Scene
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
