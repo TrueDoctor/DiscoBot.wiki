@@ -31,10 +31,10 @@ https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
 
 ***
 
+### Diebe\*Diebinnen
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefD3.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefPixel.png) |
 |-|-|-|-|-|
 
-<!--
 | ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
 |:--:| 
 | *Klassischer Nidhoggcharakter* |
@@ -59,4 +59,4 @@ https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
 ### Charaktere in Scene
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
 |:--:|
-| *Hintergrund mit Zauberer\*Zauberin* | -->
+| *Hintergrund mit Zauberer\*Zauberin* |
