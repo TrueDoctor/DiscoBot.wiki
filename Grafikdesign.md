@@ -7,7 +7,7 @@ Aktuell geplant ist es, ein Knochenmodell zu verwenden, also quasi eine Puppe zu
 | ![](https://media.discordapp.net/attachments/591665989146509339/591677838655094821/character.jpg) | ![](https://media.discordapp.net/attachments/591665989146509339/591677886235279367/character_pixel.jpg) |
 
 # Charakterentwürfe
-Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem für einen **Dieb**) besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entwürfe-sammeln 
+Hier können alle, die einen kreativen **neuen** Charakterentwurf (vor allem für eine\*n **Dieb\*in**) besitzen, diesen hochladen. Hierbei gilt, Perfektion ist nicht wichtig, es geht nur um Designrichtungen, damit später besser entschieden werden kann, wie der Charakter aussehen soll. Mehr Informationen findet ihr unter folgendem Link: https://github.com/TrueDoctor/DiscoBot/wiki/Animationen#todo-entwürfe-sammeln 
 
 Desweiteren findet ihr auch ab sofort alle Entwurfsdateien unter folgendem Link. Dabei sind *alle*, die Entwürfe erstellen, dazu aufgefordert, diese auch sinnvoll dort zu speichern:
 https://github.com/TrueDoctor/DiscoBot/tree/animation/webhogg/animation/Designs
