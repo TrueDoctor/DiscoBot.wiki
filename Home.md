@@ -23,7 +23,7 @@ Momentan findet lediglich eine Unterteilung zwischen Design und Programmierung s
 2. [Zweite Design-Session](/TrueDoctor/DiscoBot/wiki/Design-Session-2) (angesetzt am 18.07.2019)
 
 ### Programmierung Brainstorming
-1. [Erste Programmierung-Session](/TrueDoctor/DiscoBot/wiki/Programmierung-Session-1)
+1. [Erste Programmierung-Session](/TrueDoctor/DiscoBot/wiki/Programmierung-Session-1) (angesetzt am 15.07.2019)
 
 ## Namensänderung
 Im zweiten Brainstorming wurde über eine neue Namensgebung des Spiels diskutiert. Webhogg klingt zwar gut, ist aber wenig innovativ und klingt nach Klon!
