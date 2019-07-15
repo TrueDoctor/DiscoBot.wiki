@@ -64,3 +64,5 @@ Wahlverfahren *einstimmig* angenommen
 |Rasquirrel|2|0|-|
 
 => **Rask** wurde gewählt
+
+**Ende:** 19:51 Uhr
