@@ -9,28 +9,29 @@ Als Treffpunkt ist die Info-Bib Raum 001.6 (bereits reserviert) ausgewählt.
 2. Diskussion über das Wahlverfahren, mögliche Änderung für die Namensbestimmung
 3. Abstimmung über Namensliste
 
-Beginn: 17:39 Uhr
-Anwesende: Anna, Dennis, Elias, Niklas, Moritz, Max, Jan
-Redeleitung: Dennis
+***
+
+Beginn: 17:39 Uhr \
+Anwesende: Anna, Dennis, Elias, Niklas, Moritz, Max, Jan \
+Redeleitung: Dennis \
 Protokoll: Niklas
 
 ### Top 1: Recap
-Anna: Namensvorschlag hinzugefügt
-Dennis: Gedanken über Protokoll zur Darstellung der Animationen
-Elias: Design-Session => Dieb entwerfen
-Niklas: game_engine::math_simd erläutert (siehe Issue)
-Moritz: Namensvorschlag hinzugefügt, möchte Director of Marketing werden
-Max: hat versucht Zeug zum Laufen zu kriegen, hofft auf produktive Dinge, meldet sich freiwillig für `SharedArrayBuffer`-Zeug (steht auf Schmerzen)
-Jan: wollen Multithreading (Mehrfachkontrollfäden), benutzen SharedArrayBuffer
-     Grafik- und Logikinstanz, überlegen wie diese (ohne data races) kommunizieren können
+- Anna: Namensvorschlag hinzugefügt
+- Dennis: Gedanken über Protokoll zur Darstellung der Animationen
+- Elias: Design-Session => Dieb entwerfen 
+- Niklas: game_engine::math_simd erläutert (siehe Issue)
+- Moritz: Namensvorschlag hinzugefügt, möchte Director of Marketing werden
+- Max: hat versucht Zeug zum Laufen zu kriegen, hofft auf produktive Dinge, meldet sich freiwillig für `SharedArrayBuffer`-Zeug (steht auf Schmerzen)
+- Jan: wollen Multithreading (Mehrfachkontrollfäden), benutzen SharedArrayBuffer, Grafik- und Logikinstanz, überlegen wie diese (ohne data races) kommunizieren können
 
 ### Top 2: Diskussion über Wahlverfahren
-Ziel: Wahlvefahren klar definieren
+**Ziel:** Wahlverfahren klar definieren
 
-Vorauswahl: für jeden Vorschlag wird einzeln abgestimmt, wenn weniger als 50% für einen Vorschlag stimmen (also ihn akzeptabel finden), wird er eliminiert
-Hauptwahl: jeder hat zwei Stimmen (bis nur noch vier Vorschläge übrig sind, danach eine, ab dann wird ein Vorschlag, wenn er die absolute Mehrheit hat, genommen), der Vorschlag mit den wenigsten Stimmen wird eliminiert (Stichwahl wenn mehrere) und es wird erneut gewählt
+- **Vorauswahl:** für jeden Vorschlag wird einzeln abgestimmt, wenn weniger als 50% für einen Vorschlag stimmen (also ihn akzeptabel finden), wird er eliminiert
+- **Hauptwahl:** jeder hat zwei Stimmen (bis nur noch vier Vorschläge übrig sind, danach eine, ab dann wird ein Vorschlag, wenn er die absolute Mehrheit hat, genommen), der Vorschlag mit den wenigsten Stimmen wird eliminiert (Stichwahl wenn mehrere) und es wird erneut gewählt
 
-Wahlverfahren einstimmig angenommen
+Wahlverfahren *einstimmig* angenommen
 
 ### Top 3: Abstimmung über Namensliste
 #### Vorauswahl:
@@ -62,4 +63,4 @@ Wahlverfahren einstimmig angenommen
 |Fafnir    |1|-|-|
 |Rasquirrel|2|0|-|
 
-=> **Rask**
+=> **Rask** wurde gewählt
