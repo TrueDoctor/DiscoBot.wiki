@@ -3,8 +3,8 @@
 > ### **[Main Page :octocat:](/TrueDoctor/DiscoBot/wiki/Home)**
 > **Brainstorming**: \
 >       [Sessions Liste :page_with_curl:](/TrueDoctor/DiscoBot/wiki/Home#user-content-brainstorming-sessions) \
->       [Letzte Session :arrow_backward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) \
->       [Nächste Session :arrow_forward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) \
+>       [Letzte Session :arrow_backward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) \
+>       [Nächste Session :arrow_forward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-6) \
 >       [Namensänderung :pencil2:](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) \
 > **Design**: \
 >       [Sound :headphones:](/TrueDoctor/DiscoBot/wiki/Sounddesign) \
