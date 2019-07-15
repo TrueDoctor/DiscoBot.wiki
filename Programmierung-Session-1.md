@@ -1,1 +1,1 @@
-Geplant ist 15:30 Uhr bis 17:15 Uhr (also vor der Haupt-Brainstorming-Session) irgendwo wo es ein Whiteboard gibt.
+Geplant ist 15:45 Uhr bis 17:15 Uhr (also vor der Haupt-Brainstorming-Session) irgendwo wo es ein Whiteboard gibt.
