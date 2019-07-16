@@ -498,6 +498,7 @@ logic.js:39 num: 3
 ## **Die große Frage**
 
 > Wie kommunizieren wir über den shared memory?
+
 Es soll die Logik der Grafik Informationen übermitteln können.
 
 ##### Wieso können wir nicht einfach einen geteilten Speicherbereich haben, wenn nur eine\*r schreibt und eine\*r liest?
