@@ -33,8 +33,8 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 ***
 
 ### Zauberer\*Zauberinnen
-|![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/WizardPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2Ungepixelt.png)| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
-|-|-|-|-|
+|![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Wizard_pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/WizardPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Wizard.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Zauberer2Ungepixelt.png)| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Zauberer2.png) |
+|-|-|-|-|-|
 
 ***
 
