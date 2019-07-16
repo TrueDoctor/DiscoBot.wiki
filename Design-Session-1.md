@@ -16,7 +16,7 @@ Anwesende:
 - Elias
 - Dennis
 - Jan
-- Marc
+- Marcus
 - Anna
 - Jacques
 
