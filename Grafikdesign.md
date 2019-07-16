@@ -27,8 +27,9 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 ## Entwürfe
 
 ### Diebe\*Diebinnen
-| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefD3.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefEPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefFPixel.png)
-|-|-|-|-|-|-|-|
+| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefD3.png) | 
+|-|-|-|-|
+| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefEPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefFPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefGPixel.png) |
 
 ***
 
