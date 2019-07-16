@@ -15,15 +15,15 @@ Getestet wird auf der neuesten Version von Chromium (state 22.06.2019: 74.0.3729
 ### Installation
 Ihr wollt Ratatosk bei euch lokal bauen und hosten? Kein Problem! (\*hüstel\*) \
 Es werden nur folgende Dinge benötigt:
-- Rust oder rustup
-- Cargo (normalerweise beim Rust-Paket dabei)
+- Rust oder [rustup](https://rustup.rs/)
+- [Cargo](https://doc.rust-lang.org/cargo/) (normalerweise beim Rust-Paket dabei)
 - Ein Betriebssystem, das `sh` unterstützt 
 - `wasm-bindgen`, ein Tool zum generieren von Bindings für WebAssembly
-- das binaryen-Paket (`binaryen-git` im AUR) für wasm-opt
+- das [binaryen](https://github.com/webassembly/binaryen)-Paket (`binaryen-git` im AUR, :warning: Achtet darauf, dass euer Paketmanager eine möglichst neue Version ausliefert) für `wasm-opt`
 - ein webserver (python geht natürlich auch)
 
-Ihr clonet euch das Projekt mit `git clone https://github.com/TrueDoctor/DiscoBot`.
-Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/wasm` liegt das webhogg Frontend.
+Ihr kloniert euch das Projekt mit `git clone git@github.com:TrueDoctor/DiscoBot`.
+Nun geht ihr auf den gewünschten Branch. Im Pfad `webhogg/client` liegt das webhogg Frontend.
 Dort muss nur einmal die Datei `build` ausgeführt werden (`./build` oder `sh build`).
 Fertig! Jetzt muss nur noch ein Server gehostet werden.
 Am einfachsten geht das über das Python-Modul `http.server`, also ruft ihr `python3 -m http.server <port>` laufen
@@ -34,7 +34,7 @@ Prost!
 
 #### Was, wenn ich einen Buildfehler habe?
 Tja Pech gehabt.<br>
-Naja ihr habt immernoch die möglichkeit Jan zu PMmen, aber das ist nicht nötig, wenn ihr folgenden Fehler habt:
+Naja ihr habt immernoch die möglichkeit Jan (oder Max) zu PMmen, aber das ist nicht nötig, wenn ihr folgenden Fehler habt:
 ```
 it looks like the Rust project used to create this wasm file was linked against
 a different version of wasm-bindgen than this binary:
