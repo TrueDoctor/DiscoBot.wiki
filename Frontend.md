@@ -530,8 +530,8 @@ Grafik Logik
          v      v
 | 1111111000000000 |
 ```
-Jetzt hat die Grafik zur einen Hälfte den alten Status, zur anderen Hälfte aber den neuen Status gelesen. Doof.
+Jetzt hat die Grafik zum einen Teil den alten Status, zum anderen Teil aber den neuen Status gelesen. Doof.
 <hr />
 
-## See Also
+## Erblicke ebenfalls
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
