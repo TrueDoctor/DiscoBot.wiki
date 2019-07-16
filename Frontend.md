@@ -418,7 +418,7 @@ impl<T> RawVec<T, Global> {
 
 ### 10 years later
 
-Der Fehler war all die Zeit ein optimizer flag `--remove-memory`.
+Der Fehler war all die Zeit das optimizer flag `--remove-memory`.
 Ohne diese "Optimierung" funktionier auch wieder alles.
 Den Allocator muss man aber trotzdem überschreiben.
 Um das Projekt neu zu strukturieren, schreiben wir den Code neu unter [`/webhogg/client/`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client), ist ja schließlich noch nicht viel.\
@@ -543,8 +543,68 @@ Wir haben 2 Arten von Daten:
 - Resourcen (z.B. Texturen, Animationen)
 
 Die Resourcen sollen fest in einem geteilten Puffer stehen, weil ihre Anzahl und Größe zu compile-time bekannt sind.
-Und die Spielestatus sollen in einer "Ring-Queue" (…oder so) gespeichert werden. 
+Und die Spielestatus sollen in einer "Ring-Queue" (…oder so) gespeichert werden. Ein Spielstatus wird recht klein sein (ungefähr 100 Bytes) und soll jeden Logikframe geschrieben werden. Man schreibt die kompletten Spielstatus in Blöcken einfach hintereinander in einen Puffer fixer Länge:
+```
+                                                     Pointer  Ende
+                                                        v      v
+| Status 0 | Status 1 | Status 2 | Status 3 | ... | Status n |
+```
+Irgendwann wird die Logik das Ende des Puffers erreichen. Dann fängt die Logik wieder an von Anfang an zu schreiben:
+```
+                    Pointer                                           Ende
+                       v                                               v
+| Status n + 1 | Status n + 2 | Status 2 | Status 3 | ... | Status n |
+```
+Wir haben einen Pointer, der immer auf den letzten fertiggeschriebenen Status zeigt, von dem die Grafik lesen kann.
+Problem ist allerdings, wenn die Grafik Dinge liest, die gerade geschrieben werden, weil die Logik seit dem Lesen des Pointers einmal von der Grafik überrundet wurde. Dies ist aber sehr unwahrscheinlich.
+Ein anderes Problem ist, dass man davon ausgeht, dass Resourcen statisch sind und der Spielstatus eine geringe Größe hat.
+Vorteil ist, dass man wenig Overhead an Speicherverwaltung hat.
 
+##### Die "Message-Queue"
+
+Die Idee dahinter ist, dass die Logik über eine Queue Messages an die Grafik schickt und nicht zwischen Spielstatus und Resource unterschieden wird. Wir haben also eine Queue, in der Messages in Blöcken hintereinander stehen.
+```
+┏━━━━━━━━━┓
+┃ Pointer ┃
+┗━━━━┳━━━━┛
+     ┃   
+     ┃    ┏━━━━━━━━━┓ ┏━━━━━━━━━┓
+     v    ┃         v ┃         v 
+| - Message 1 | - Message 2 | - Message 3 | … |
+```
+Jeder Block zeigt auf seinen Nächsten.
+Nun kommt die Grafik. 
+Sie geht an die Addresse, die der Pointer angibt, evaluiert eine Message, setzt ein read flag und stellt den Pointer auf das nächste Element, falls dieses existiert.
+```
+┏━━━━━━━━━┓
+┃ Pointer ┣━━━━━━━━━━━━━┓
+┗━━━━━━━━━┛             ┃
+                        ┃
+            ┏━━━━━━━┓   ┃  ┏━━━━━━━━━┓
+            ┃       v   v  ┃         v
+| <R> Message 1 | - Message 2 | - Message 3 | … |
+```
+Wenn jetzt die Logik ein Element pushen will, kann jetzt der gelesene Block überschrieben werden.
+```
+┏━━━━━━━━━┓
+┃ Pointer ┣━━━━━━━━━━┓
+┗━━━━━━━━━┛          ┃
+        ┏━━━━━━━━━━━━╋━━━━━━━━━━━━━━━┓
+        ┃            ┃  ┏━━━━━━━━━┓  ┃
+        v            v  ┃         v  ┃
+| - Message 4 | - Message 2 | - Message 3 | … |
+```
+Und wenn jetzt die Grafik wieder etwas pushen will, kann es das hinten dranhängen.
+```
+┏━━━━━━━━━┓
+┃ Pointer ┣━━━━━━━━━━┓
+┗━━━━━━━━━┛          ┃
+     ┏━━━━━━━━━━━━━━━╋━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+     ┃  ┏━━━━━━━━━━━━╋━━━━━━━━━━━━━━━┓            ┃
+     ┃  ┃            ┃  ┏━━━━━━━━━┓  ┃            ┃
+     ┃  v            v  ┃         v  ┃            v
+| - Message 4 | - Message 2 | - Message 3 | - Message 5 |
+```
 <hr />
 
 ## Erblicke ebenfalls
