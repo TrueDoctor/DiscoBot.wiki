@@ -12,9 +12,15 @@ Auch zu beachten sind dabei noch verfügbare und bezahlbare Domains:
 - dipsa.xyz
 - irox.io
 
+
+
 ## Namensliste
+
+In der 5. Brainstorming-Session wurde über den Namen des Projekt abgestimmt. \
+Dabei wurde **Rask** als Name gewählt!
+***
 - Webhogg
-- Ratatosk (nordische Mythologie, Nidhogg)
+- Ratatosk (nordische Mythologie, Nidhogg) \
 ![OOOh ein Eichhööörncheeen!!](https://www.wunderweib.de/assets/styles/article_image/public/field/image/129/eichhoernchen-baby.jpg?itok=ZnIfw2k6=52x)
 - Overkill
 - Ragnarök
