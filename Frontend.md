@@ -531,6 +531,20 @@ Grafik Logik
 | 1111111000000000 |
 ```
 Jetzt hat die Grafik zum einen Teil den alten Status, zum anderen Teil aber den neuen Status gelesen. Doof.
+
+##### Was machen wir dann?
+
+Keine Ahnung. Aber wir haben schon 2 Ansätze:
+
+##### Die "Ring-Queue" (…oder so)
+
+Wir haben 2 Arten von Daten:
+- Spielestatus
+- Resourcen (z.B. Texturen, Animationen)
+
+Die Resourcen sollen fest in einem geteilten Puffer stehen, weil ihre Anzahl und Größe zu compile-time bekannt sind.
+Und die Spielestatus sollen in einer "Ring-Queue" (…oder so) gespeichert werden. 
+
 <hr />
 
 ## Erblicke ebenfalls
