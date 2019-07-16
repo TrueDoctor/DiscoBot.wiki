@@ -416,5 +416,121 @@ impl<T> RawVec<T, Global> {
 
 <hr />
 
-### See Also
+### 10 years later
+
+Der Fehler war all die Zeit ein optimizer flag `--remove-memory`.
+Ohne diese "Optimierung" funktionier auch wieder alles.
+Den Allocator muss man aber trotzdem überschreiben.
+Um das Projekt neu zu strukturieren, schreiben wir den Code neu unter [`/webhogg/client/`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client), ist ja schließlich noch nicht viel.\
+Wir haben jetzt 3 Crates:
+- [`webhogg-wasm-graphics`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/graphics)
+- [`webhogg-wasm-logic`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/logic)
+- [`webhogg-wasm-shared`](/TrueDoctor/DiscoBot/tree/wasm/webhogg/client/shared)
+
+In `webhogg-wasm-shared` steht jetzt ein Allocator:
+```rust
+impl MutableAllocator {
+    unsafe fn alloc(&mut self, layout: Layout) -> *mut u8 {
+        let size = layout_to_size(layout);
+        let pos = self.pos;
+        self.pos += size;
+        pos as *mut u8
+    }
+
+    #[allow(unused_variables)]
+    unsafe fn dealloc(&mut self, ptr: *mut u8, layout: Layout) {
+    }
+}
+```
+
+Folgendes Programm funktioniert jetzt:
+
+> logic/entries.rs
+```rust
+#[wasm_bindgen]
+pub fn init() {
+    unsafe {
+        crate::ALLOCATOR.reset();
+    }
+    unsafe {
+        let addr = ADDR as *mut u32;
+        *addr = 0;
+    }
+    log("logic entry reached");
+}
+
+#[wasm_bindgen]
+pub fn frame() {
+    unsafe {
+        let addr = ADDR as *mut u32;
+        log(&format!("num: {}", *addr));
+    }
+}
+```
+> graphics/entries.rs
+```rust
+#[wasm_bindgen]
+pub fn init() {
+    unsafe {
+        crate::ALLOCATOR.reset();
+    }
+    log("graphics entry reached");
+}
+
+#[wasm_bindgen]
+pub fn frame() {
+    unsafe {
+        let addr = ADDR as *mut u32;
+        *addr += 1;
+    }
+}
+```
+> Output
+```output
+logic entry reached
+graphics.js:39 graphics entry reached
+logic.js:39 num: 0
+logic.js:39 num: 1
+logic.js:39 num: 2
+logic.js:39 num: 3
+```
+
+## **Die große Frage**
+
+> Wie kommunizieren wir über den shared memory?
+Es soll die Logik der Grafik Informationen übermitteln können.
+
+##### Wieso können wir nicht einfach einen geteilten Speicherbereich haben, wenn nur eine\*r schreibt und eine\*r liest?
+
+Geht nicht. Stellt euch folgendes Szenario vor:
+Der geteilte Speicherbereich hat 2048 Bytes:\
+```
+| 0000000000000000 |
+```
+Jetzt überschreibt die Logik den Speicherbereich (kann es nur Byte für Byte):
+```
+ Logik
+ v
+| 0000000000000000 |
+```
+```
+     Logik
+     v
+| 1110000000000000 |
+```
+Nun kommt die Grafik und ließt. Grafik kann aber schneller lesen, als Logik schreiben kann:
+```
+Grafik Logik
+ v     v
+| 1111100000000000 |
+```
+```
+         Logik  Grafik
+         v      v
+| 1111111000000000 |
+```
+Jetzt hat die Grafik zur einen Hälfte den alten Status, zur anderen Hälfte aber den neuen Status gelesen. Doof.
+<hr />
+
+## See Also
 * offizielles wasm-bindgen tutorial: https://rustwasm.github.io/docs/wasm-bindgen/
