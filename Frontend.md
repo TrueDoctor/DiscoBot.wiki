@@ -574,7 +574,7 @@ Die Idee dahinter ist, dass die Logik über eine Queue Messages an die Grafik sc
 ```
 Jeder Block zeigt auf seinen Nächsten.
 Nun kommt die Grafik. 
-Sie geht an die Addresse, die der Pointer angibt, evaluiert eine Message, setzt ein read flag und stellt den Pointer auf das nächste Element, falls dieses existiert.
+Sie geht an die Addresse, die der Pointer angibt, evaluiert eine Message, stellt den Pointer auf das nächste Element und setzt ein read flag, falls dieses existiert.
 ```
 ┏━━━━━━━━━┓
 ┃ Pointer ┣━━━━━━━━━━━━━┓
@@ -594,7 +594,7 @@ Wenn jetzt die Logik ein Element pushen will, kann jetzt der gelesene Block übe
         v            v  ┃         v  ┃
 | - Message 4 | - Message 2 | - Message 3 | … |
 ```
-Und wenn jetzt die Grafik wieder etwas pushen will, kann es das hinten dranhängen.
+Und wenn jetzt die Logik wieder etwas pushen will, kann sie das hinten dranhängen.
 ```
 ┏━━━━━━━━━┓
 ┃ Pointer ┣━━━━━━━━━━┓
