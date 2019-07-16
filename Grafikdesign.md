@@ -32,26 +32,17 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 
 ***
 
-| ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | 
-|:--:| 
-| *Klassischer Nidhoggcharakter* |
+### Zauberer/Zauberin
+|![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/WizardPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2Ungepixelt.png)| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
+|-|-|-|-|
 
-| ![Strichmännchen](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Stickman.png) | ![Schwarzer Stirnbandkerl](https://github.com/EliasSchaut/Ressources/blob/master/Designs/BlackHeadbandMan.png)
-|:--: | :--:|
-| *Strichpersönchen* | *Ninja\*Kunoichi* |
+***
 
-| ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard.png) | 
-|:--:| 
-| *Zauberer\*Zauberin* |
+### Sonstige
+| ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Stickman.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/BlackHeadbandMan.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/HunterPixel.png) |
+|-|-|-|-|
 
-| ![Jäger](https://github.com/EliasSchaut/Ressources/blob/master/Designs/HunterPixel.png) | ![Zauberer](https://github.com/EliasSchaut/Ressources/blob/master/Designs/WizardPixel.png) | ![Dieb](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ThiefPixel.png)|
-|:--:|:--:|:--:|
-| *Jäger\*In Strichpersönchen* | *Zauberer\*Zauberin Strichpersönchen* | *Dieb\*In Strichpersönchen* |
-
-| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2Ungepixelt.png)| ![Zauberer2](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Zauberer2.png) |
-|:--:|:--:|
-| *Zauberer\*Zauberin Ungepixelt* | *Zauberer\*Zauberin* |
-
+***
 
 ### Charaktere in Szene
 | ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
