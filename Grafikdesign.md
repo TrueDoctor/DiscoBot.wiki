@@ -27,25 +27,25 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 ## Entwürfe
 
 ### Diebe\*Diebinnen
-| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/Thief4Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefB1Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefC3Pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefD3.png) |  ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefI.png) |
+| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/A/Thief4Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/B/ThiefB1Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/C/ThiefC3Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/D/ThiefD3.png) |  ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) |
 |-|-|-|-|-|
-| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefEPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefFPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Thief/ThiefGPixel.png) |
+| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/E/ThiefE.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/F/ThiefFPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/G/ThiefGPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/Thief/ThiefPixel.png) |
 
 ***
 
 ### Zauberer\*Zauberinnen
-|![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Wizard_pixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/WizardPixel.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Wizard.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Zauberer2Ungepixelt.png)| ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Wizard/Zauberer2.png) |
+|![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Wizard/WizardC/Wizard_pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/Wizard/WizardPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Wizard/WizardA/WizardScaled.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Wizard/WizardB/WizardB2Unpixelated.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Wizard/WizardB/WizardB2.png) |
 |-|-|-|-|-|
 
 ***
 
 ### Sonstige
-| ![Klassischer Nidhoggcharakter](https://github.com/EliasSchaut/Ressources/blob/master/Designs/ClassicNidhoog.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/Stickman.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/BlackHeadbandMan.png) | ![](https://github.com/EliasSchaut/Ressources/blob/master/Designs/HunterPixel.png) |
+| ![Klassischer Nidhoggcharakter](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/ClassicNidhogg/ClassicNidhoog.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/StickmanBlank/StickmanAktion.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Ninja/Ninja.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/Hunter/HunterPixel.png) |
 |-|-|-|-|
 
 ***
 
 ### Charaktere in Szene
-| ![](https://github.com/EliasSchaut/Ressources/blob/master/Scenes/NidhoggBackground_Wizard.jpg) |
+| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Scenes/NidhoggBackground_WizardB.jpg) |
 |:--:|
 | *Hintergrund mit Zauberer\*Zauberin* |
