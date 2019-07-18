@@ -23,9 +23,8 @@ Ihr könnt die darin enthaltene *stehen*-Animation selbstverständlich auch auf 
 Folgende Animationen wurden mit *DragonBones* erstellt. Es handelt sich hierbei lediglich um Entwürfe um die Möglichkeiten auszutesten und um besser entscheiden zu können, in welche Animations-Richtung man am Ende geht.
 
 ## Ungepixelt
-![](https://github.com/EliasSchaut/Ressources/blob/master/NidhoggStehen.gif)
-![](https://github.com/EliasSchaut/Ressources/blob/master/SickmanStehen.gif)
+|![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Animation/NidhoggClassic/standing/NidhoggStehen.gif) |![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Animation/Stickman/standing/SickmanStehen.gif) |
+|-|-|
 ## Gepixelt
-
-![](https://github.com/EliasSchaut/Ressources/blob/master/NidhoggClassicStehenPixel.gif)
-![](https://github.com/EliasSchaut/Ressources/blob/master/StickmanStehenPixel.gif)
+ ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Animation/NidhoggClassic/standing/NidhoggClassicStehenPixel.gif) |![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Animation/Stickman/standing/StickmanStehenPixel.gif) |
+|-|-|
