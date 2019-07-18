@@ -5,8 +5,8 @@
 >       [Sessions Liste :page_with_curl:](/TrueDoctor/DiscoBot/wiki/Home#user-content-brainstorming-sessions) \
 >       [Letzte Session :arrow_backward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) \
 >       [Nächste Session :arrow_forward:](/TrueDoctor/DiscoBot/wiki/Brainstorming-6) \
->       [Last Design-Session :point_left:](/TrueDoctor/DiscoBot/wiki/Design-Session-1) \
->       [Next Design-Session :point_right:](/TrueDoctor/DiscoBot/wiki/Design-Session-2) \
+>       [Last Design-Session :point_left:](/TrueDoctor/DiscoBot/wiki/Design-Session-2) \
+>       [Next Design-Session :point_right:](/TrueDoctor/DiscoBot/wiki/Design-Session-3) \
 >       [Namensänderung :pencil2:](/TrueDoctor/DiscoBot/wiki/Namens%C3%A4nderung) \
 > **Design**: \
 >       [Sound :headphones:](/TrueDoctor/DiscoBot/wiki/Sounddesign) \
