@@ -616,10 +616,13 @@ Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 
 |C|P|Aktion|
 |-|-|------|
-|0|0|------|
-|0|1|------|
-|1|0|------|
-|1|1|------|
+|0|0|Buffer 1 schreiben, P=1|
+|0|1|Buffer 2 schreiben, P=2|
+|0|2|Buffer 1 schreiben, P=1|
+|1|1|Buffer 2 schreiben, P=2|
+|1|2|P=1, Buffer 2 schreiben, P=2|
+|2|1|P=2, Buffer 1 schreiben, P=1|
+|2|2|Buffer 1 schreiben, P=1|
 
 <hr />
 
