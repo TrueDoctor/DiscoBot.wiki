@@ -6,3 +6,4 @@ Als Treffpunkt ist die Info-Bib Raum 001.5 (bereits reserviert) ausgewählt.
 
 ## Tops
 1. Diskutieren über Entwürfe des Diebs
+2. Vorschläge für Thema des Spiels (Let's face it - we should have done that sooner)
