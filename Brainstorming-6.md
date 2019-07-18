@@ -6,5 +6,5 @@ Als Treffpunkt ist die Info-Bib ausgewählt.
 
 ## Tops
 1. Berichte
-2. Umbenennung des Reposetories
+2. Umbenennung des Repositories
 3. Klärung wie wichtig es ist mal ein festes Thema für das Spiel zu finden (Let's face it - we should have done that sooner)
