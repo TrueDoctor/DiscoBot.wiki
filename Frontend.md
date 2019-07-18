@@ -614,8 +614,8 @@ Wenn der Grafik-Thread lesen will, schaut er sich zunächst P an (wenn P=0 wird 
 
 ```
 let mut x = p;
-c = x
-while x!= p {
+c = x;
+while x != p {
    x = p;
    c = x;
 }
