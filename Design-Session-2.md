@@ -6,46 +6,44 @@ Als Treffpunkt ist die Info-Bib Raum 001.5 (bereits reserviert) ausgewählt.
 
 ## Tops
 1. Diskutieren über Entwürfe des Diebs
-2. Vorschläge für Thema des Spiels (Let's face it - we should have done that sooner)
-Redeleitung: Elias
-Protokoll: Moritz
 
+## Protokoll
+Anwesende:
+- Elias
+- Anna
+- Moritz
+- Dennis
+- Jan
+
+Redeleitung: Elias \
+Protokollierende Person: Moritz \
 Beginn 16:12
 
-Ziel: Entwuerfe besprechen, auf Richtung einigen
+***
 
-Entwuerfe vorgestestellt
+### Top 1: *Diskutieren über Entwürfe des Diebs*
 
-Problem: Mangel an Identitaet
+**Ziel:** Entwürfe besprechen, auf Richtung einigen (bzw. Einschränken)
+- Elias: stellt Entwürfe vor
+  - Problem: Mangel an Identität
+- **Meinungsrunde:**
+  - Elias: für einfarbige (schlichtere) Charaktere wie zum Beispiel [Elias Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/C/ThiefC4Pixel.png)
+  - Anna: Gegen schwarze Charaktere bzw. einfarbige Charaktere => mehr Details und Farbvarianz, wie zum Beispiel bei [Annas Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) (auch hellere Farben, nicht nur dunkelgrün und schwarz)
+  - Moritz: 
+      - Schlägt vor, evtl. auf Farben, Geometrie konzentrieren => Charaktere eher abstrakt als natürlich evtl. einfarbig, wobei sich die Map der Farbe anpasst (z.B. Geometry Dash bzw. Hexagon)
+      - meisten Entwürfe bis jetzt keine (wirkliche) Pixelart (z.B. [Annas Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) von weitem fast wie ungepixelt)
+      - Genauso wie Anna gegen schwarze Charaktere
+      - Will Artstyle
+      - Shortcut für Kunst
+  - Dennis: Auch für mehr Details und bessere Pixelgrafik
+  - Jan: bei [Dennis Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/I/ThiefIPixel.png) Farbvarianz gut
+- **Eingrenzung des Charakteraussehens des Diebes\*der Diebin**
+  - Mehrzahl für eher menschlichen aussehenden Dieb\*Diebin (Moritz immer noch für abstrakt)
+  - Frage nach zeitlichem aussehen des Diebes\*der Diebin (Fantasy, Gegenwärtig, Futuristisch)
+    - Fantasy: Mehrheit für traditionelles Aussehen (Umhang, Kapuze, verschleiert, Dolch, etc.) (findet Moritz langweilig)
+    - Gegenwart: Idee Richtung Panzerknacker (angedeutet durch [Elias Entwurf](/TrueDoctor/DiscoBot/raw/animation/webhogg/animation/Designs/Character/Thief/G/ThiefGPixel.png))
+    - Futuristisch: Noch keine Entwürfe oder konkreten Ideen => eher schwierig
+  - **TODO** gegenwärtigen Charakter Entwerfen (Design)
+  - **TODO** mehr Fantasy-Entwürfe im traditionellen Stil
 
-Moritz schlaegt vor evtl auf Farben, Geometrie konzentrieren
-
-Artstyle finden
-
-Problem: Pixelart zu detailliert
-
-fast schon volle Aufloesung
-
-=> unverpixelt oder mehr verpixelt
-
-Jan: bei Denissens Entwurf Farbvarianz gut
-
-meisten Entwuerfe bis jetzt keine Pixelart
-
-Elias will professionell sein (versagt klaeglich)
-
-Jeder (auf einmal, singend, crescendo): Geometry Dash ist cool
-
-Moritz, Anna sind gegen Schwarze (yikes)
-
-Moritz: 1 Farbe pro Character
-
-Moritz: Zeichnen faellt schwer => wir sollten was Abstraktes machen
-
-Dennisens Laptop hat haessliche Sticker
-
-Dennis muss seinen Bildschirm kalibrieren
-
-Elias: Mehr moderne Entwuerfe
-
-Moritz: Shortcut fuer Kunst
+Ende 17:30
