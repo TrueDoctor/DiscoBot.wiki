@@ -612,6 +612,16 @@ Es gibt zwei Buffer (1 und 2), die jeweils einen Game-State speichern können. W
 
 Wenn der Grafik-Thread lesen will, schaut er sich zunächst P an (wenn P=0 wird nichts gemacht, nach der Initialisierung sollte dieser Fall nicht mehr auftreten), und setzt dann C auf diesen Wert. Nun kann es allerdings sein, dass sich P in dieser Zeit verändert hat, also wird eine while-Schleife ausgeführt, die solange P nach C kopiert bis P sich in dieser Zeit nicht mehr verändert hat. Ist dies der Fall, kann aus Buffer C gelesen werden. Danach wird C wieder auf 0 gesetzt.
 
+```
+let mut x = p;
+c = x
+while x!= p {
+   x = p;
+   c = x;
+}
+read_buffer(x);
+c = 0;
+```
 Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
 
 |C|P|Aktion|
