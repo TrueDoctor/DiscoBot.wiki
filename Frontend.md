@@ -605,6 +605,22 @@ Und wenn jetzt die Logik wieder etwas pushen will, kann sie das hinten dranhäng
      ┃  v            v  ┃         v  ┃            v
 | - Message 4 | - Message 2 | - Message 3 | - Message 5 |
 ```
+
+## Aktuelle Buffer-Idee (WIP)
+
+Es gibt zwei Buffer (1 und 2), die jeweils einen Game-State speichern können. Weiterhin gibt es eine Consumer-Flag (C) und eine Producer-Flag (P), welche jeweils die Zustände 0 (kein Buffer), 1 (Buffer 1) oder 2 (Buffer 2) haben können. P zeigt an, in welchem Buffer valide Daten liegen, C zeigt an, aus welchem Buffer gerade gelesen wird. Das System beruht darauf dass immer ein Thread nur liest und der andere nur schreibt.
+
+Wenn der Grafik-Thread lesen will, schaut er sich zunächst P an, und setzt dann C auf diesen Wert (nach der Initialisierung kann P nicht mehr 0 sein). Nun kann es allerdings sein, dass sich P in dieser Zeit verändert hat, also wird eine while-Schleife ausgeführt, die solange P nach C kopiert bis P sich in dieser Zeit nicht mehr verändert hat. Ist dies der Fall, kann aus Buffer C gelesen werden.
+
+Wenn der Logik-Thread schreiben will, wird folgende Tabelle betrachtet:
+
+|C|P|Aktion|
+|-|-|------|
+|0|0|------|
+|0|1|------|
+|1|0|------|
+|1|1|------|
+
 <hr />
 
 ## Erblicke ebenfalls
