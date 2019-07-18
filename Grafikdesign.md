@@ -27,9 +27,9 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
 ## Entwürfe
 
 ### Diebe\*Diebinnen
-| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/A/Thief4Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/B/ThiefB1Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/C/ThiefC3Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/D/ThiefD3.png) |  ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) |
+| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/A/Thief4Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/B/ThiefB1Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/C/ThiefC4Pixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/D/ThiefD3.png) |  ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/H/ThiefH.png) |
 |-|-|-|-|-|
-| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/E/ThiefE.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/F/ThiefFPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/G/ThiefGPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/Thief/ThiefPixel.png) |
+| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/E/ThiefE.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/F/ThiefFPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/G/ThiefGPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Stickmans/Thief/ThiefPixel.png) | ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Designs/Character/Thief/I/ThiefIPixel.png) |
 
 ***
 
