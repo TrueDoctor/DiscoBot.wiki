@@ -21,6 +21,7 @@ Momentan findet lediglich eine Unterteilung zwischen Design und Programmierung s
 ### Design Brainstorming
 1. [Erste Design-Session](/TrueDoctor/DiscoBot/wiki/Design-Session-1) (angesetzt am 11.07.2019)
 2. [Zweite Design-Session](/TrueDoctor/DiscoBot/wiki/Design-Session-2) (angesetzt am 18.07.2019)
+3. [Dritte Design-Session](/TrueDoctor/DiscoBot/wiki/Design-Session-3) (angesetzt am 25.07.2019)
 
 ### Programmierung Brainstorming
 1. [Erste Programmierung-Session](/TrueDoctor/DiscoBot/wiki/Programmierung-Session-1) (angesetzt am 15.07.2019)
