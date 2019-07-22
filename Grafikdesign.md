@@ -24,6 +24,10 @@ Bedenkt, dass die Charaktere zwar in voller Auflösung animieren werden, später
   - Verrauschen könnte auch eine Möglichkeit sein, gut aussehende Farbflächen zu erzeugen, die nicht monoton erscheinen sollen
 - Definierte Ränder in Pixelgrafiken können gut aussehen, müssen aber auch nicht zwingend umgesetzt werden
 
+## Logos
+|![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk1.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk2.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk3.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk4.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk5.png)| ![](/TrueDoctor/DiscoBot/blob/animation/webhogg/animation/Logos/ratatosk6.png)|
+|-|-|-|-|-|-|
+
 ## Entwürfe
 
 ### Diebe\*Diebinnen
