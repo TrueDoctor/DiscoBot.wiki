@@ -13,6 +13,7 @@ Hier sind die relevanten Subkategorien
 3. [Dritte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-3) (angesetzt an 01.07.2019)
 4. [Vierte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-4) (angesetzt am 08.07.2019)
 5. [Fünfte Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-5) (angesetzt am 15.07.2019)
+6. [Sechste Session](/TrueDoctor/DiscoBot/wiki/Brainstorming-6) (angesetzt am 22.07.2019)
 
 ## Gruppen Brainstorming
 Neben allgemeinen Brainstorming Sessions ist es auch wichtig, sich auch in den kleineren Gruppen zu treffen und auszutauschen. \
