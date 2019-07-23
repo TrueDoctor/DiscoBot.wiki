@@ -4,9 +4,6 @@ Als Treffpunkt ist die Info-Bib Raum 001.5 ausgewählt.
 
 Über Zeit und Ort kann aber jederzeit in Discord diskutiert werden.
 
-Reledeitung: Dennis \
-Protokoll: Samuel
-
 ### Tops
 1. Aktueller Stand
 2. CI erklären (Dennis)
@@ -24,7 +21,7 @@ Protokoll: Samuel
 - Niklas
 - Samuel
 
-Redeleitung liegt bei Dennis
+Redeleitung: Dennis \
 Protokoll: Samuel
 
 Beginn: 17:45
