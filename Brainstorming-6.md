@@ -22,7 +22,7 @@ Anwesende:
 - Jacques (von 18:19 bis 18:20)
 
 Redeleitung: Niklas \
-Protokollierende Person: Elias \
+Protokoll: Elias \
 Begin: 17:42
 
 ***
@@ -36,22 +36,22 @@ Begin: 17:42
 - Samuel: An Dingen gearbeitet, aber nichts fertig bekommen
 
 ### Top 1: *Umbenennung des Repositories*
-- Dennis: Durch Umbenennung muss das Repositorie neu geklont werden; zusätzlich werden alle Links umbenannt => Frage ob Link Rask bzw. Ratatosk
-- Jan und Nicklas: Rask kürzer und schneller zu tippen, außerdem Name des Projekts
+- Dennis: Durch Umbenennung muss das Repository neu geklont werden; zusätzlich werden alle Links umbenannt => Frage ob Link Rask bzw. Ratatosk
+- Jan und Niklas: Rask kürzer und schneller zu tippen, außerdem Name des Projekts
 - Abstimmung über Lang- oder Kurzform:
   - 4 für Langform
   - 1 für Kurzform
   - 1 Enthaltung
-- **Ratatosk** wurde als Name des Repositorie gewählt
-- Dennis: Schreibt alle an, wenn Repositorie umbenannt wurde
-  - **Wichtig:** Aufpassen, dass man nichts mehr auf dem alten Repositorie macht
+- **Ratatosk** wurde als Name des Repositories gewählt
+- Dennis: Schreibt alle an, wenn Repository umbenannt wurde
+  - **Wichtig:** Aufpassen, dass man nichts mehr auf dem alten Repository macht
 
 ### Top 2: *Über mögliches Thema diskutieren*
 - Samuel: Design ist schwierig ohne ein Thema
 - Vorschläge: 
-  - Marcus' Idee: Eichhörnchen läuft auf dem Weltenbaum Yggdrasil, wobei die Welten die unterschiedlichen Level sind, und setzt die Charaktere mit seinem bzw. ihrem Puschelschwanz in den Welten ab (Start des Matches) und zieht den Gewinner*in der Runde (der es ans Ende der Map schafft) wieder hoch (Ziel der Charaktere ist es, wieder aus der Map zu kommen)
+  - Marcus' Idee: Eichhörnchen läuft auf dem Weltenbaum Yggdrasil, wobei die Welten die unterschiedlichen Level sind, und setzt die Charaktere mit seinem bzw. ihrem Puschelschwanz in den Welten ab (Start des Matches) und zieht den Gewinner* der Runde (der es ans Ende der Map schafft) wieder hoch (Ziel der Charaktere ist es, wieder aus der Map zu kommen)
   - Postapokalyptisches Campussystem
-- **Beschluss:** Unter vorbehalt wird Marcus' Idee als Thema des Spiels festgelegt (In Discord kann jederzeit darüber diskutiert werden)
+- **Beschluss:** Unter Vorbehalt wird Marcus' Idee als Thema des Spiels festgelegt (In Discord kann jederzeit darüber diskutiert werden)
 
 ### Top 3: *Über Logos diskutieren*
 - Anna: stellt ihre Logos vor => Eichhörnchenlogos, weil süß
